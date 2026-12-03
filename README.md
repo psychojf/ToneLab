@@ -165,6 +165,10 @@ Neither holds any audio, impulse response or amp model data. Tone Lab only reads
 
 See [HOW_TO.txt](HOW_TO.txt) for a walkthrough, or press F1 in the program.
 
+## Accessibility
+
+What works with the keyboard, colour and display scaling, the known gaps (the window is not usable with a screen reader yet), and the command-line alternative: [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
 ## License
 
 [MIT](LICENSE)
