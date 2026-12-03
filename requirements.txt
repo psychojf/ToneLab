@@ -1,0 +1,3 @@
+# AT5 Tone Lab runs on the Python standard library alone (Tkinter ships with Python on Windows).
+# PyInstaller is only needed to build the .exe.
+pyinstaller>=6.0

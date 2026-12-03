@@ -1,0 +1,32 @@
+{
+  "renames": {
+    "fa1de2e2-102b-4edf-b3b5-23ceaeddedf0": {"Volume": "Level"}
+  },
+  "params": {
+    "53d32ff2-4726-40d8-93ef-70f23fd36b73": {"Band*": {"scale": "linear_amp"}},
+    "8d7ff76e-9273-46b6-95d5-3d7bd667fff2": {"Band*": {"scale": "linear_amp"}},
+    "9f1147a6-302f-48f3-a5bc-26cc5d399a8b": {"*Gain": {"scale": "linear_amp"}},
+    "0455f997-43ca-4c9b-9269-286a19d10d48": {
+      "Threshold": {"scale": "linear_amp"},
+      "Release": {"scale": "ms"},
+      "Depth": {"scale": "db"}
+    },
+    "b66b51c2-d9a3-4909-b7e0-cd1e51636e97": {"Band*": {"scale": "db"}},
+    "10d30877-da5f-44c8-becb-c5476e9451a0": {
+      "Volume": {"scale": "db"},
+      "HiPass": {"scale": "hz"},
+      "LowPass": {"scale": "hz"}
+    }
+  },
+  "channels": {
+    "75ad4a0e-5c75-443d-8617-9681c4fe58d3": {
+      "selector": "Channele_MesaDualRectifier",
+      "map": {"Ch 1": "^Ch1", "Ch 2": "^Ch2", "Ch 3": "^Ch3"}
+    }
+  },
+  "notes": {
+    "5aa37004-52de-4846-bb7b-1816d98562de": "Measured: soft 1:2 downward expander, threshold about -61 + 4*T dBFS. Chokes pinch harmonics with the EMG 81.",
+    "b66b51c2-d9a3-4909-b7e0-cd1e51636e97": "Measured: cascade of RBJ peaking filters, Q = 4.0, values in dB.",
+    "719106ad-5c84-4f94-a9db-eb3264281314": "LA-2A style opto compressor. It is not a limiter."
+  }
+}

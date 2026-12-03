@@ -1,0 +1,3033 @@
+[
+ {
+  "guid": "a91067a3-fd80-40a8-be35-0681da5c4f47",
+  "kind": "amp",
+  "name": "American Clean MKIII",
+  "short": "Am Clean MKIII",
+  "keywords": "Mesa/Boogie,MKIII,Combo,Guitar"
+ },
+ {
+  "guid": "ac08939a-32bf-496c-96ac-5d6c530abf14",
+  "kind": "amp",
+  "name": "Jazz Amp 120",
+  "short": "Jazz Amp 120",
+  "keywords": "Roland,JC-120,Combo,Guitar"
+ },
+ {
+  "guid": "300ed819-d21b-4589-b095-afd038e9f08c",
+  "kind": "amp",
+  "name": "JH 1200",
+  "short": "JH 1200",
+  "keywords": "Sunn,1200S,Head,Guitar"
+ },
+ {
+  "guid": "5d235e0d-9fd7-429e-b483-6f815281f3d7",
+  "kind": "amp",
+  "name": "British Copper 30TB",
+  "short": "Brit Copper 30TB",
+  "keywords": "VOX,AC30, Combo,Guitar"
+ },
+ {
+  "guid": "26fbbf20-f88e-46de-a76f-5aabd2c8fd8d",
+  "kind": "amp",
+  "name": "HiAmp",
+  "short": "HiAmp",
+  "keywords": "Hiwatt,DR103,Head,Guitar"
+ },
+ {
+  "guid": "7788f707-4ef2-44cd-862a-a82ffdf7172b",
+  "kind": "amp",
+  "name": "JH Gold",
+  "short": "JH Gold",
+  "keywords": "Marshall,JTM 45,Head,Guitar"
+ },
+ {
+  "guid": "a2f18e96-4d56-4372-b438-11bd0f42f6f3",
+  "kind": "amp",
+  "name": "SilverTwelve",
+  "short": "SilverTwelve",
+  "keywords": "Silvertone,Twin Twelve 1484,Head,Guitar"
+ },
+ {
+  "guid": "4af9d89a-c06b-4c8f-b137-af72bc58fded",
+  "kind": "amp",
+  "name": "American Lead MKIII",
+  "short": "Am Lead MKIII",
+  "keywords": "Mesa/Boogie,MKIII,Combo,Guitar"
+ },
+ {
+  "guid": "802af8da-63c6-4ccf-a4b9-6d13255ef57f",
+  "kind": "amp",
+  "name": "Metal Lead W",
+  "short": "Metal Lead W",
+  "keywords": "Randall,Warhead 300,Head,Guitar"
+ },
+ {
+  "guid": "ecb60014-617c-4637-9435-28c1480a0e8f",
+  "kind": "amp",
+  "name": "360Bass Preamp",
+  "short": "360Bass",
+  "keywords": "Acoustic,360,Preamp,Bass"
+ },
+ {
+  "guid": "9d71083c-4f67-4e3d-9a1a-77431a6d1c10",
+  "kind": "amp",
+  "name": "Green BA250",
+  "short": "Green BA250",
+  "keywords": "Trace Elliot,AH250,Head,Guitar"
+ },
+ {
+  "guid": "ca4587b9-3960-49de-9509-5a61e9b5cbae",
+  "kind": "amp",
+  "name": "American Vintage B",
+  "short": "Am Vintage B",
+  "keywords": "Fender,Bassman,Silverface,Head,Guitar,Jimi Hendrix"
+ },
+ {
+  "guid": "84f03443-ae64-4c7e-970f-06d1191cd906",
+  "kind": "amp",
+  "name": "American Vintage D",
+  "short": "Am Vintage D",
+  "keywords": "Fender,Dual-Showman,Head,Guitar,Jimi Hendrix"
+ },
+ {
+  "guid": "95b9bc84-89fa-48f5-a336-26a30a044ca3",
+  "kind": "amp",
+  "name": "American Vintage T",
+  "short": "Am Vintage T",
+  "keywords": "Fender,Twin Reverb,Silverface,Combo,Guitar,Jimi Hendrix"
+ },
+ {
+  "guid": "d089ef66-b5c4-4274-910c-6a6ee194cf04",
+  "kind": "amp",
+  "name": "British Lead S100",
+  "short": "Brit Lead S100",
+  "keywords": "Marshall,1959,JTM100,Super Lead,Head,Guitar,Jimi Hendrix"
+ },
+ {
+  "guid": "f1d8d4c0-770c-469e-88fc-0fa2ffe7e8bc",
+  "kind": "amp",
+  "name": "SVX-500",
+  "short": "SVX-500",
+  "keywords": "Ampeg,BA500,Combo,Bass"
+ },
+ {
+  "guid": "ff274db4-43c3-4fb9-b44d-d04aefd13b28",
+  "kind": "amp",
+  "name": "SVX-15R",
+  "short": "SVX-15R",
+  "keywords": "Ampeg,B-15R,Portaflex,Flip Top,Head,Bass"
+ },
+ {
+  "guid": "52f28b23-80e3-4f43-9508-4447258b11c0",
+  "kind": "amp",
+  "name": "SVX-CL",
+  "short": "SVX-CL",
+  "keywords": "Ampeg,SVT-CLASSIC,Head,Bass"
+ },
+ {
+  "guid": "862b5977-9c12-4665-88cd-86f668da8877",
+  "kind": "amp",
+  "name": "SVX-PRO",
+  "short": "SVX-PRO",
+  "keywords": "Ampeg,SVT-4PRO,Head,Bass"
+ },
+ {
+  "guid": "2aa0f50f-a6c9-4edd-97c2-df71a24087db",
+  "kind": "amp",
+  "name": "SVX-VR",
+  "short": "SVX-VR",
+  "keywords": "Ampeg,SVT-VR,Head,Bass"
+ },
+ {
+  "guid": "0265b273-d648-47c7-a5ef-579acba82a0a",
+  "kind": "amp",
+  "name": "SVX-4B",
+  "short": "SVX-4B",
+  "keywords": "Ampeg,V-4B,Head,Bass"
+ },
+ {
+  "guid": "41f3868c-62c3-4bd0-8c29-130e9426d4e9",
+  "kind": "amp",
+  "name": "SVX-15N",
+  "short": "SVX-15N",
+  "keywords": "Ampeg,HERITAGE,B-15N,Head,Bass"
+ },
+ {
+  "guid": "e3d7fcaa-742f-421c-902e-5f04c0290b96",
+  "kind": "amp",
+  "name": "BM 30",
+  "short": "BM 30",
+  "keywords": "VOX,AC30,Head,Guitar,Brian May"
+ },
+ {
+  "guid": "ebecb740-4f64-4a7e-97b7-0b733e7e55da",
+  "kind": "amp",
+  "name": "BM DK",
+  "short": "BM DK",
+  "keywords": "Deacy,John Deacon,Combo,Guitar,Brian May"
+ },
+ {
+  "guid": "5558e374-6d37-4674-a05e-2e005830d24e",
+  "kind": "amp",
+  "name": "V3M",
+  "short": "V3M",
+  "keywords": "Carvin,V3M,Head,Guitar"
+ },
+ {
+  "guid": "f970b981-527b-4eb8-ab92-fee301d74678",
+  "kind": "amp",
+  "name": "Brit Valve Pre",
+  "short": "Brit Pre",
+  "keywords": "Marshall,JMP-1TM,Preamp,Guitar"
+ },
+ {
+  "guid": "8fe96936-5178-4950-9b80-d89c32534bad",
+  "kind": "amp",
+  "name": "Brit 8000",
+  "short": "Brit 8000",
+  "keywords": "Marshall,JCM,800,TM,Head,Guitar"
+ },
+ {
+  "guid": "cbf3c00f-dc31-4c7f-a409-f7fdbca005a8",
+  "kind": "amp",
+  "name": "Brit 9000",
+  "short": "Brit 9000",
+  "keywords": "Marshall,JCM,900,TM,Head,Guitar"
+ },
+ {
+  "guid": "e1eed2cf-6777-46c4-ada2-65df0d7afc46",
+  "kind": "amp",
+  "name": "Red Pig",
+  "short": "Red Pig",
+  "keywords": "Marshall,Major,Head,Guitar"
+ },
+ {
+  "guid": "3930eb8b-3eda-4079-b86d-7bfd7d4449bc",
+  "kind": "amp",
+  "name": "Brit Silver",
+  "short": "Brit Silver",
+  "keywords": "Marshall,Jubilee,Head,Guitar"
+ },
+ {
+  "guid": "cfa6b70c-2c6c-4b83-b881-571a6343dfac",
+  "kind": "amp",
+  "name": "Darrell 100",
+  "short": "Darrell 100",
+  "keywords": "Randall,RG 100,Head,Guitar"
+ },
+ {
+  "guid": "592bb813-9b42-4e33-af03-8ecc3f6edc93",
+  "kind": "amp",
+  "name": "Jazz Amp 120 CFH",
+  "short": "Jazz Amp 120 CFH",
+  "keywords": "Roland,Jazz Chorus,JC-120,1986,Combo,Guitar"
+ },
+ {
+  "guid": "abdcae70-bff2-4b02-bf2f-d716dd8e8adf",
+  "kind": "amp",
+  "name": "MAZ 18 Jr",
+  "short": "MAZ 18 Jr",
+  "keywords": "Dr. Z, MAZ 18Jr.,Combo,Guitar"
+ },
+ {
+  "guid": "cc59b472-2a2f-40b1-97f4-6ee4b7536c87",
+  "kind": "amp",
+  "name": "Z Wreck",
+  "short": "Z WrecK",
+  "keywords": "Dr. Z,Z Wreck,Head,Guitar"
+ },
+ {
+  "guid": "c936fc9c-1594-48c8-b561-824827452a66",
+  "kind": "amp",
+  "name": "E650",
+  "short": "E650",
+  "keywords": "ENGL,E650,Head,Guitar"
+ },
+ {
+  "guid": "88d927a0-e399-4a1d-ac68-0699eee85f02",
+  "kind": "amp",
+  "name": "Powerball",
+  "short": "Powerball",
+  "keywords": "ENGL,Powerball,Head,Guitar"
+ },
+ {
+  "guid": "d4d5b530-0ce1-46cf-a47e-bf0224fa715e",
+  "kind": "amp",
+  "name": "'57 Deluxe",
+  "short": "'57 Deluxe",
+  "keywords": "Fender,'57 Deluxe,Combo,Guitar"
+ },
+ {
+  "guid": "d0546d04-505c-42b1-8e9e-668a16adcfa8",
+  "kind": "amp",
+  "name": "Pro Junior",
+  "short": "Pro Junior",
+  "keywords": "Fender,Pro Junior,Combo,Guitar"
+ },
+ {
+  "guid": "f0951b1e-91d2-4360-80d7-793fa785d2d6",
+  "kind": "amp",
+  "name": "'64 Vibroverb Custom",
+  "short": "'64 Vibroverb",
+  "keywords": "Fender,Vibroverb,Combo,Guitar"
+ },
+ {
+  "guid": "89b3caab-dffb-4c29-85d9-2a60cb93c566",
+  "kind": "amp",
+  "name": "'65 Deluxe Reverb",
+  "short": "'65 Deluxe",
+  "keywords": "Fender,Deluxe Reverb,Combo,Guitar"
+ },
+ {
+  "guid": "b3869f27-a9f1-4482-add4-9512c16917ea",
+  "kind": "amp",
+  "name": "'65 Twin Reverb",
+  "short": "'65 Twin",
+  "keywords": "Fender,Twin Reverb,Combo,Guitar,Reverb"
+ },
+ {
+  "guid": "f4b89ab3-8ca6-44ee-b90b-a570040c8a3d",
+  "kind": "amp",
+  "name": "Super-Sonic",
+  "short": "Super-Sonic",
+  "keywords": "Fender,Supersonic,Combo,Guitar"
+ },
+ {
+  "guid": "dffa559d-7b12-464a-9fbf-877ca25f5cf3",
+  "kind": "amp",
+  "name": "Vibro-King",
+  "short": "Vibro-King",
+  "keywords": "Fender,Vibroking,Vibrato,Combo,Guitar"
+ },
+ {
+  "guid": "3fcc8ad1-6d5e-416d-9c3d-7aae91c6f4d4",
+  "kind": "amp",
+  "name": "'59 Bassman LTD",
+  "short": "'59 Bassman",
+  "keywords": "Fender,'59 Bassman,Limited,Guitar,Head"
+ },
+ {
+  "guid": "9e6f407a-161d-433b-bddc-8565103fc9ce",
+  "kind": "amp",
+  "name": "Bassman 300",
+  "short": "Bassman 300",
+  "keywords": "Fender,Bassman 300,Bass,Head"
+ },
+ {
+  "guid": "016a8c2a-489e-49da-81d7-5b72feb60f74",
+  "kind": "amp",
+  "name": "Champion 600",
+  "short": "Champion 600",
+  "keywords": "Fender,Champion 600,Guitar,Combo"
+ },
+ {
+  "guid": "907be0ce-a419-4281-901f-dcd6763de54a",
+  "kind": "amp",
+  "name": "MH-500 Metalhead",
+  "short": "MH-500",
+  "keywords": "Fender,MH-500,Metalhead,Head,Guitar"
+ },
+ {
+  "guid": "131366d6-a73d-43bb-8357-d1f7b78b79a5",
+  "kind": "amp",
+  "name": "TBP-1",
+  "short": "TBP-1",
+  "keywords": "Fender,TBP-1,Bass,Preamp"
+ },
+ {
+  "guid": "2a1f483c-a136-45b6-81ec-e92c60f8d009",
+  "kind": "amp",
+  "name": "'65 Princeton",
+  "short": "'65 Princeton",
+  "keywords": "Fender,Princeton,Reverb,Combo,Guitar"
+ },
+ {
+  "guid": "5f4f50a1-d5cb-43be-ad11-084e4ff21ea6",
+  "kind": "amp",
+  "name": "'57 Champ",
+  "short": "'57 Champ",
+  "keywords": "Fender,Champ,Guitar,Combo"
+ },
+ {
+  "guid": "a0fa7c56-0772-4ddd-9320-c2ee254a3c4a",
+  "kind": "amp",
+  "name": "'57 Custom Champ",
+  "short": "'57 Custom Champ",
+  "keywords": "Fender,'57 Custom,Champ,Guitar,Combo"
+ },
+ {
+  "guid": "bf860ad9-cd8a-425b-8049-29211fce237a",
+  "kind": "amp",
+  "name": "'57 Custom Deluxe",
+  "short": "'57 Custom Deluxe",
+  "keywords": "Fender,'57 Custom Deluxe,Combo,Guitar"
+ },
+ {
+  "guid": "4c9e667b-932a-42e3-a5d8-a9d9374c9959",
+  "kind": "amp",
+  "name": "'57 Custom Twin-Amp",
+  "short": "'57 Custom Twin",
+  "keywords": "Fender,'57,Custom Twin,Guitar,Combo"
+ },
+ {
+  "guid": "6c421302-9602-4ee8-b94a-672aa24cdde4",
+  "kind": "amp",
+  "name": "'57 Custom Pro-Amp",
+  "short": "'57 Custom Pro",
+  "keywords": "Fender,'57,Custom Pro,Guitar,Combo"
+ },
+ {
+  "guid": "6f1c22b5-3593-4d86-a9a3-fae8c9504d77",
+  "kind": "amp",
+  "name": "'57 Bandmaster",
+  "short": "'57 Bandmaster",
+  "keywords": "Fender,'57,Bandmaster,Combo,Guitar"
+ },
+ {
+  "guid": "d3c791b9-58f1-41d2-8a88-797e98cc5b29",
+  "kind": "amp",
+  "name": "'65 Super Reverb",
+  "short": "'65 Super Reverb",
+  "keywords": "Fender,'65,Super Reverb,Guitar,Combo"
+ },
+ {
+  "guid": "f2190a68-52ea-408a-9c39-2ea8279c0d43",
+  "kind": "amp",
+  "name": "'53 Bassman",
+  "short": "'53 Bassman",
+  "keywords": "Fender,'53,Bassman"
+ },
+ {
+  "guid": "d33c157e-aa68-4cba-a9cb-4e2cff5c3caf",
+  "kind": "amp",
+  "name": "MB 150 S",
+  "short": "MB 150 S",
+  "keywords": "Gallien Krueger,MB 150 S"
+ },
+ {
+  "guid": "55078333-dcfd-41ac-9e87-cd6ea334507a",
+  "kind": "amp",
+  "name": "JCA20H",
+  "short": "JCA20H",
+  "keywords": "Jet City,333,JCA20H"
+ },
+ {
+  "guid": "913db945-c3a9-4e96-ad17-9c8d1053d913",
+  "kind": "amp",
+  "name": "JCA100H",
+  "short": "JCA100H",
+  "keywords": "Jet City,333,JCA100H"
+ },
+ {
+  "guid": "c13004d2-9a19-4ae9-8c0e-9894c5e769c8",
+  "kind": "amp",
+  "name": "122",
+  "short": "122",
+  "keywords": "Leslie,122,Rotary"
+ },
+ {
+  "guid": "3f4b67ce-214f-445f-a0c1-b7d08f13029d",
+  "kind": "amp",
+  "name": "122A",
+  "short": "122A",
+  "keywords": "Leslie,122A"
+ },
+ {
+  "guid": "2e94cff0-16da-445b-98bb-b8a47bc2d2da",
+  "kind": "amp",
+  "name": "147",
+  "short": "147",
+  "keywords": "Leslie,147"
+ },
+ {
+  "guid": "a913acaa-80f1-4703-981c-406ec2e50874",
+  "kind": "amp",
+  "name": "3300W",
+  "short": "3300W",
+  "keywords": "Leslie,3300"
+ },
+ {
+  "guid": "6c4fc562-aa92-4e39-b73e-85773fd6a97a",
+  "kind": "amp",
+  "name": "G37 / St12",
+  "short": "G37 / St12",
+  "keywords": "Leslie,G37,Studio"
+ },
+ {
+  "guid": "2ea3ecfb-1b0c-417a-8788-86f5915f43c5",
+  "kind": "amp",
+  "name": "Brit 100 Mod 34/36",
+  "short": "Brit 100 Mod 34/36",
+  "keywords": "Marshall,AFD 100,Slash"
+ },
+ {
+  "guid": "155f0121-a2ee-4e16-aaa0-44948f9be44f",
+  "kind": "amp",
+  "name": "Brit L.A. Gold",
+  "short": "Brit L.A. Gold",
+  "keywords": "Marshall,JCM SLASH 2555SL,Slash"
+ },
+ {
+  "guid": "6ec4bf7a-dc59-4443-b2fb-1e645bf5192c",
+  "kind": "amp",
+  "name": "Mark III",
+  "short": "Mark III",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Mark III,Mark 3"
+ },
+ {
+  "guid": "1fbf7d6e-dad8-470f-b204-4d96b5466893",
+  "kind": "amp",
+  "name": "Mark IV",
+  "short": "Mark IV",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Mark IV,Mark 4"
+ },
+ {
+  "guid": "75ad4a0e-5c75-443d-8617-9681c4fe58d3",
+  "kind": "amp",
+  "name": "Dual Rectifier",
+  "short": "Dual Rectifier",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Dual Rectifier"
+ },
+ {
+  "guid": "c85e5dc4-d051-4aad-846f-038b0b5233c5",
+  "kind": "amp",
+  "name": "Triple Rectifier",
+  "short": "Triple Rectifier",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Triple Rectifier"
+ },
+ {
+  "guid": "1284c9cc-6efa-4720-a0da-106a2d2af1d8",
+  "kind": "amp",
+  "name": "TransAtlantic TA-30",
+  "short": "TA-30",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,TransAtlantic,TA-30"
+ },
+ {
+  "guid": "6e8690b3-f6cf-4c36-b3c2-7f38fcc5706e",
+  "kind": "amp",
+  "name": "OR-120",
+  "short": "OR 120",
+  "keywords": "Orange,OR120"
+ },
+ {
+  "guid": "99e446c7-49df-45b1-bff9-26d95e10c763",
+  "kind": "amp",
+  "name": "Tiny Terror",
+  "short": "Tiny Terror",
+  "keywords": "Orange,Tiny Terror"
+ },
+ {
+  "guid": "e6151532-1028-422c-9a5d-fc57594ce8e8",
+  "kind": "amp",
+  "name": "RockerVerb 50",
+  "short": "RockerVerb 50",
+  "keywords": "Orange,Rockerverb 50"
+ },
+ {
+  "guid": "dd7b0e06-a17a-4851-83c4-ee32ca303b01",
+  "kind": "amp",
+  "name": "AD 30",
+  "short": "AD 30",
+  "keywords": "Orange,AD30TC"
+ },
+ {
+  "guid": "e3260631-d81f-4c76-9e4f-d12be6ede5cb",
+  "kind": "amp",
+  "name": "Thunderverb 200",
+  "short": "Thunderverb 200",
+  "keywords": "Orange,Thunderverb 200"
+ },
+ {
+  "guid": "dfb00647-6603-4fe1-a67a-5690a4dad0fb",
+  "kind": "amp",
+  "name": "AD 200",
+  "short": "AD 200",
+  "keywords": "Orange,AD200"
+ },
+ {
+  "guid": "3c25674f-a418-4fec-863c-f94495c746a0",
+  "kind": "amp",
+  "name": "Dual Terror",
+  "short": "Dual Terror",
+  "keywords": "Orange,Dual Terror"
+ },
+ {
+  "guid": "827aedfb-cdc1-412e-8e47-5bac3c3c6d06",
+  "kind": "amp",
+  "name": "OR 50",
+  "short": "OR 50",
+  "keywords": "Orange,OR50"
+ },
+ {
+  "guid": "4a22ac9f-aabb-4180-b697-5d5710a1acc2",
+  "kind": "amp",
+  "name": "SLD 100",
+  "short": "SLD 100",
+  "keywords": "Soldano, SLO-100,SLO,100"
+ },
+ {
+  "guid": "f058124b-498f-4899-8b29-35453d6aecff",
+  "kind": "amp",
+  "name": "Bi-Valve",
+  "short": "Bi-Valve",
+  "keywords": "THD,BiValve"
+ },
+ {
+  "guid": "1e170e52-9ff7-40ff-995f-fab2cdef7cf5",
+  "kind": "amp",
+  "name": "SJ50",
+  "short": "SJ50",
+  "keywords": "Peavey,5150,Joe Satriani"
+ },
+ {
+  "guid": "57c43635-a976-46e0-a5c1-ef843bbba616",
+  "kind": "amp",
+  "name": "Satch VM",
+  "short": "Satch VM",
+  "keywords": "Marshall,JVM,410,HJS,JVM410HJS,Joe Satriani"
+ },
+ {
+  "guid": "31040aa1-71f2-4135-b2fa-3546020e2ecd",
+  "kind": "amp",
+  "name": "Boston 100",
+  "short": "Boston 100",
+  "keywords": "Rockman,X100"
+ },
+ {
+  "guid": "18f9d728-018e-4e22-9121-b7f411b2bb77",
+  "kind": "amp",
+  "name": "New York B750",
+  "short": "New York B750",
+  "keywords": "Aguilar,DB750"
+ },
+ {
+  "guid": "c81fb9d5-defb-4c65-ba59-205b9b9ea21e",
+  "kind": "amp",
+  "name": "MiniPlex 20",
+  "short": "MiniPlex 20",
+  "keywords": "Friedman,Pink Taco,PT-20"
+ },
+ {
+  "guid": "f24511a1-8ade-4f93-b781-ade541f0a921",
+  "kind": "amp",
+  "name": "SilverPlate 50",
+  "short": "SilverPlate 50",
+  "keywords": "PRS,Paul Red Smith,Archon 50"
+ },
+ {
+  "guid": "185e9cde-535b-42ab-abd1-4fbdb52d4808",
+  "kind": "amp",
+  "name": "VHandcraft 4",
+  "short": "VHandcraft 4",
+  "keywords": "Diezel,VH4"
+ },
+ {
+  "guid": "4b13e59f-32b7-4a69-abd0-28d0909cef89",
+  "kind": "amp",
+  "name": "German 34",
+  "short": "German 34",
+  "keywords": "Bogner,Ecstasy,XTC,3534"
+ },
+ {
+  "guid": "0d4c8b80-92d6-4f40-8178-51ba0179eb1d",
+  "kind": "amp",
+  "name": "American Tube Vintage",
+  "short": "American T Vintage",
+  "keywords": "Fender,Bassman"
+ },
+ {
+  "guid": "71a76a9f-cf70-4f59-971f-9864a055523c",
+  "kind": "amp",
+  "name": "American Tube Clean 1",
+  "short": "American T Clean 1",
+  "keywords": "Fender,SuperReverb,Super Reverb"
+ },
+ {
+  "guid": "533d3c6c-b3cd-455c-a3a1-642016f5cda9",
+  "kind": "amp",
+  "name": "British Blue Tube 30TB",
+  "short": "British BT 30TB",
+  "keywords": "VOX,AC30,Blue Panel"
+ },
+ {
+  "guid": "fb5fc82f-a926-4591-87d2-168906fd79d3",
+  "kind": "amp",
+  "name": "British Tube Lead 1",
+  "short": "British T Lead 1",
+  "keywords": "Marshall,JCM 800"
+ },
+ {
+  "guid": "12db8dc3-fbda-478d-98f8-64ce892478d5",
+  "kind": "amp",
+  "name": "British Tube Lead 2",
+  "short": "British T Lead 2",
+  "keywords": "Marshall,JCM 900"
+ },
+ {
+  "guid": "9400d18f-5f72-40ac-aa37-861ba3f18da5",
+  "kind": "amp",
+  "name": "Metal Lead T",
+  "short": "Metal Lead T",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Triple Recrifier"
+ },
+ {
+  "guid": "1b5961b1-f862-4c8a-9a9b-a920da8c5cc2",
+  "kind": "amp",
+  "name": "Vintage Metal Lead",
+  "short": "V Metal Lead",
+  "keywords": "Marshall,JMP100"
+ },
+ {
+  "guid": "82972243-cd55-4b43-82f3-f15e3bc13dc7",
+  "kind": "amp",
+  "name": "American Tube Clean 2",
+  "short": "American T Clean 2",
+  "keywords": "Fender, Deluxe Reverb"
+ },
+ {
+  "guid": "15761216-f2fe-4d41-a6ec-9bff8199517c",
+  "kind": "amp",
+  "name": "Metal Clean T",
+  "short": "MetalClT",
+  "keywords": "Mesa,Boogie,Mesa/Boogie,Triple Recrifier,Red Channel"
+ },
+ {
+  "guid": "dcc7c825-76f4-4703-8e1f-b8a12b30b1de",
+  "kind": "amp",
+  "name": "Metal Lead V",
+  "short": "Metal Lead V",
+  "keywords": "Peavey,5150"
+ },
+ {
+  "guid": "bca11751-a7c1-49f5-846d-031f7eb780f0",
+  "kind": "amp",
+  "name": "Modern Tube Lead",
+  "short": "Modern Tube Lead",
+  "keywords": "Mesa,Mesa/Boogie,Boogie,Dual Recrifier"
+ },
+ {
+  "guid": "bd903ed7-82bf-41cc-9834-685b6e3667b5",
+  "kind": "amp",
+  "name": "Tube Vintage Combo",
+  "short": "Tube Vintage Combo",
+  "keywords": "Supro,'50s"
+ },
+ {
+  "guid": "cd657b5a-7cc1-4934-b296-58789188b662",
+  "kind": "amp",
+  "name": "Custom Modern Hi-Gain",
+  "short": "Custom Hi-Gain",
+  "keywords": "AmpliTube,IK Multimedia,Modern,Hi-Gain"
+ },
+ {
+  "guid": "ad4ea282-ced9-49d0-9670-e9782ce5c5b7",
+  "kind": "amp",
+  "name": "Solid State Bass Preamp",
+  "short": "Solid State Bass",
+  "keywords": "AmpliTube,IK Multimedia,Solid State,Bass"
+ },
+ {
+  "guid": "48503c68-f5e4-40d6-a4e1-75b0168e5e6f",
+  "kind": "amp",
+  "name": "Custom Solid State Clean",
+  "short": "Solid State Clean",
+  "keywords": "AmpliTube,IK Multimedia,Solid State,Clean"
+ },
+ {
+  "guid": "2a95b351-ba28-473d-b0a7-fd924f32d9f9",
+  "kind": "amp",
+  "name": "Custom Solid State Fuzz",
+  "short": "Solid State Fuzz",
+  "keywords": "AmpliTube,IK Multimedia,Solid State,Fuzz"
+ },
+ {
+  "guid": "2ed045ad-a344-4b35-b95e-0d3a3c1220ce",
+  "kind": "amp",
+  "name": "Custom Solid State Lead",
+  "short": "Solid State Lead",
+  "keywords": "AmpliTube,IK Multimedia,Solid State,Lead"
+ },
+ {
+  "guid": "2ed4e896-6cf4-40ee-bc12-15f0c4d38b65",
+  "kind": "amp",
+  "name": "Triple Crown",
+  "short": "Triple Crown",
+  "keywords": "Mesa,Boogie,Triple,Crown,TC100"
+ },
+ {
+  "guid": "d31154a9-8b5f-4abf-b079-d2e728d2c564",
+  "kind": "amp",
+  "name": "Mark V",
+  "short": "Mark V",
+  "keywords": "Mesa,Boogie,Mark Five,MKV"
+ },
+ {
+  "guid": "d9aa41f9-4e51-4719-929c-251d07f2f276",
+  "kind": "amp",
+  "name": "California Tweed",
+  "short": "California Tweed",
+  "keywords": "Mesa,Boogie,California,Tweed"
+ },
+ {
+  "guid": "6e5c01fe-e1be-4e91-8657-74718ac8cb6e",
+  "kind": "amp",
+  "name": "Mark IIC+",
+  "short": "Mark IIC+",
+  "keywords": "Mesa,Boogie,Mark 2C+, Mark IIC+,C+,CPlus"
+ },
+ {
+  "guid": "25818891-3084-4feb-bd06-7a37d7221bcf",
+  "kind": "amp",
+  "name": "TONEX",
+  "short": "TONEX",
+  "keywords": ""
+ },
+ {
+  "guid": "6ea64fbe-8fd5-4eac-a216-28cb0f07faa3",
+  "kind": "cab",
+  "name": "4x10+tw Bass",
+  "short": "4x10+tw Bass",
+  "keywords": "SWR,Goliath"
+ },
+ {
+  "guid": "f7902634-12e9-4a2d-9f9a-bcd22781cdab",
+  "kind": "cab",
+  "name": "2x12 JP Jazz",
+  "short": "2x12 JP Jazz",
+  "keywords": "Roland,Jazz Chorus,JC-120"
+ },
+ {
+  "guid": "8f3296c5-9056-4fe5-b9c6-d0d0db113080",
+  "kind": "cab",
+  "name": "1x18 Horn Bass",
+  "short": "1x18 Horn Bass",
+  "keywords": "Acoustic,360"
+ },
+ {
+  "guid": "d9083a81-5a8b-4b19-990e-4d933bed5067",
+  "kind": "cab",
+  "name": "2x12 Open Vintage",
+  "short": "2x12 Open Vintage",
+  "keywords": "VOX,AC30"
+ },
+ {
+  "guid": "2bca68bf-1cbd-4b37-b6c2-1b40e1902e5c",
+  "kind": "cab",
+  "name": "4x12 Metal V 1",
+  "short": "4x12 Metal V 1",
+  "keywords": "Peavey,5150"
+ },
+ {
+  "guid": "8a9bd7a7-d080-4023-9a60-e8cfcddccf0e",
+  "kind": "cab",
+  "name": "4x12 Metal F 1",
+  "short": "4x12 Metal F 1",
+  "keywords": "Fender"
+ },
+ {
+  "guid": "9ef10de4-2781-4ab7-9179-c1cc4b6615e5",
+  "kind": "cab",
+  "name": "4x12 HiAmp",
+  "short": "4x12 HiAmp",
+  "keywords": "HiWatt,DR103"
+ },
+ {
+  "guid": "3b999e93-6120-4a91-b3d7-0f2902be747f",
+  "kind": "cab",
+  "name": "4x10+tw TE Bass",
+  "short": "4x10+tw TE Bass",
+  "keywords": "Trace Elliot"
+ },
+ {
+  "guid": "63387c79-e174-4d78-9d5e-86fdaa8bc45e",
+  "kind": "cab",
+  "name": "SVX-500",
+  "short": "SVX-500",
+  "keywords": "Ampeg,BA500"
+ },
+ {
+  "guid": "291a5adb-cc71-4eda-be0d-5a0af6bea973",
+  "kind": "cab",
+  "name": "SVX-15R",
+  "short": "SVX-15R",
+  "keywords": "Ampeg,B-15R,Portaflex,Filp Flop"
+ },
+ {
+  "guid": "fad46e0e-3760-484f-9f7b-85f0376780ef",
+  "kind": "cab",
+  "name": "SVX-410B",
+  "short": "SVX-410B",
+  "keywords": "Ampeg,BXT 410H"
+ },
+ {
+  "guid": "6ac86da3-7341-4a2f-b9c4-ecd118c559c4",
+  "kind": "cab",
+  "name": "SVX-212H",
+  "short": "SVX-212H",
+  "keywords": "Ampeg,PB-212H"
+ },
+ {
+  "guid": "1052d32a-7bd7-4463-98c0-b9cc18a000be",
+  "kind": "cab",
+  "name": "SVX-410S",
+  "short": "SVX-410S",
+  "keywords": "Ampeg,SVT-410H"
+ },
+ {
+  "guid": "b11418d6-9a01-42a9-a85b-cd287ac7a98e",
+  "kind": "cab",
+  "name": "SVX-810E",
+  "short": "SVX-810E",
+  "keywords": "Ampeg,SVT-810 E"
+ },
+ {
+  "guid": "b31f4357-3c42-4c89-8736-64f25bcbed9d",
+  "kind": "cab",
+  "name": "SVX-810 AV",
+  "short": "SVX-810 AV",
+  "keywords": "Ampeg,SVT-810 AV"
+ },
+ {
+  "guid": "a56735e4-226b-4887-bbb7-9a04fa080c0f",
+  "kind": "cab",
+  "name": "SVX-212 AV",
+  "short": "SVX-212 AV",
+  "keywords": "Ampeg,SVT-212 AV"
+ },
+ {
+  "guid": "4da81432-6ff0-4ed4-9df0-119b19ea8681",
+  "kind": "cab",
+  "name": "SVX-15N",
+  "short": "SVX-15N",
+  "keywords": "Ampeg,HERITAGE,B-15N"
+ },
+ {
+  "guid": "72b72d5c-a977-4921-8ed9-d342ddfe964d",
+  "kind": "cab",
+  "name": "2x12 BM 30 Blue",
+  "short": "2x12 BM 30 Blue",
+  "keywords": "VOX,AC30,Triple,Blue"
+ },
+ {
+  "guid": "85d85251-4cb2-4ade-b04c-9c6e150e41d7",
+  "kind": "cab",
+  "name": "2x12 BM 30 H70",
+  "short": "2x12 BM 30 H70",
+  "keywords": "VOX,AC30,Triple,Gold"
+ },
+ {
+  "guid": "2a7c02cf-d725-4168-9d9c-b804a3cf0ffb",
+  "kind": "cab",
+  "name": "1x6 BM DK",
+  "short": "1x6 BM DK",
+  "keywords": "Deacey,John Deacon,Brian May"
+ },
+ {
+  "guid": "b1de33d6-c660-4bf6-b290-79626a35149e",
+  "kind": "cab",
+  "name": "2x12 V3M",
+  "short": "2x12 V3M",
+  "keywords": "Carvin,212V"
+ },
+ {
+  "guid": "017a9c1f-cffb-493b-abd0-54c31aac30aa",
+  "kind": "cab",
+  "name": "4x12 Darrell 412",
+  "short": "4x12 Darrell 412",
+  "keywords": "Randall,412 JB"
+ },
+ {
+  "guid": "9e11f49f-5131-4c05-963a-b56ba8fc41bb",
+  "kind": "cab",
+  "name": "2x12 JP Jazz CFH",
+  "short": "2x12 JP Jazz CFH",
+  "keywords": "Roland,JC-120"
+ },
+ {
+  "guid": "c895007f-963a-499c-bd76-7cb9fbf31a96",
+  "kind": "cab",
+  "name": "1x12 MAZ 18 Jr.",
+  "short": "1x12 MAZ 18 Jr.",
+  "keywords": "Dr. Z,MAX 18 Jr."
+ },
+ {
+  "guid": "bce514e5-5fa0-40c3-ae1d-85093a3d62f6",
+  "kind": "cab",
+  "name": "2x12 Z Wreck",
+  "short": "2x12 Z Wreck",
+  "keywords": "Dr. Z"
+ },
+ {
+  "guid": "8eaae0e6-4c9b-471e-814b-6a4596a4d153",
+  "kind": "cab",
+  "name": "E 412 PRO XXL",
+  "short": "E 412 PRO XXL",
+  "keywords": "ENGL,412,PRO,XXL"
+ },
+ {
+  "guid": "088fe7ff-34f6-4a64-9a7c-0f938f05553d",
+  "kind": "cab",
+  "name": "E 412 Standard",
+  "short": "E 412 Standard",
+  "keywords": "ENGL,412,Standard"
+ },
+ {
+  "guid": "70b17311-7b73-4415-968e-c26543e22e18",
+  "kind": "cab",
+  "name": "'57 Deluxe",
+  "short": "'57 Deluxe",
+  "keywords": "Fender,'57,Deluxe,57"
+ },
+ {
+  "guid": "06834dae-1774-4a8a-9ff0-e8a1f05b4ae5",
+  "kind": "cab",
+  "name": "Pro Junior",
+  "short": "Pro Junior",
+  "keywords": "Fender,Pro,Junior"
+ },
+ {
+  "guid": "7a1b419a-fbd7-4507-93e3-d6dba20ea7ad",
+  "kind": "cab",
+  "name": "'64 Vibroverb Custom",
+  "short": "'64 Vibroverb Custom",
+  "keywords": "Fender,'64,Vibroverb,Custom,64"
+ },
+ {
+  "guid": "57aa5488-221b-4f3f-bb80-bdf0083efe52",
+  "kind": "cab",
+  "name": "'65 Deluxe Reverb",
+  "short": "'65 Deluxe Reverb",
+  "keywords": "Fender,Deluxe,Reverb,'65,65"
+ },
+ {
+  "guid": "8b37839c-5798-4584-8aca-b7bfce4819a6",
+  "kind": "cab",
+  "name": "'65 Twin Reverb",
+  "short": "'65 Twin Reverb",
+  "keywords": "Fender,'65,Twin,Reverb,65"
+ },
+ {
+  "guid": "67012b6a-0886-41d3-9a03-daa13ed47c34",
+  "kind": "cab",
+  "name": "Super-Sonic",
+  "short": "Super-Sonic",
+  "keywords": "Fender,Super,Sonic,Super-Sonic"
+ },
+ {
+  "guid": "104346d1-5fbc-474d-bcf0-7980cbe04a82",
+  "kind": "cab",
+  "name": "Vibro-King",
+  "short": "Vibro-King",
+  "keywords": "Fender,Vibro,King,Vibroking"
+ },
+ {
+  "guid": "4614704e-7ca2-4736-a750-648fe9033650",
+  "kind": "cab",
+  "name": "'59 Bassman",
+  "short": "'59 Bassman",
+  "keywords": "Fender,'59,Bassman,59"
+ },
+ {
+  "guid": "b3900806-4600-4cc0-a2f2-217b9ec09c5f",
+  "kind": "cab",
+  "name": "Bass 810 Pro",
+  "short": "Bass 810 Pro",
+  "keywords": "Fender,Bass,810,Pro"
+ },
+ {
+  "guid": "4b4c561b-68d7-4311-ae31-2432817850bd",
+  "kind": "cab",
+  "name": "Champion 600",
+  "short": "Champion 600",
+  "keywords": "Fender,Champion,600"
+ },
+ {
+  "guid": "bd7bff67-d9c8-472a-95f7-54ba61e1441c",
+  "kind": "cab",
+  "name": "MH-412SL",
+  "short": "MH-412SL",
+  "keywords": ""
+ },
+ {
+  "guid": "c275ee33-8180-4b0c-9215-dd6f37aa2394",
+  "kind": "cab",
+  "name": "Vibratone",
+  "short": "Vibratone",
+  "keywords": "Fender,Vibratone"
+ },
+ {
+  "guid": "223ef7e4-1afe-4c89-b707-362f0c100d04",
+  "kind": "cab",
+  "name": "'65 Princeton",
+  "short": "'65 Princeton",
+  "keywords": "Fender,'65,Princeton,65"
+ },
+ {
+  "guid": "f7f9e974-28f8-4303-b177-39e620c60e9e",
+  "kind": "cab",
+  "name": "'57 Champ",
+  "short": "'57 Champ",
+  "keywords": "Fender,'57,Champ,57"
+ },
+ {
+  "guid": "36ca806c-5136-4370-baa4-ce45b3c1c9af",
+  "kind": "cab",
+  "name": "1x8 '57 Custom Champ",
+  "short": "1x8 '57 Custom Champ",
+  "keywords": "Fender,'57,Custom,Champ,57"
+ },
+ {
+  "guid": "7efbb008-6942-4538-875b-d65fc7321617",
+  "kind": "cab",
+  "name": "1x12 '57 Custom Deluxe",
+  "short": "1x12 '57 Custom Deluxe",
+  "keywords": "Fender,'57,Custom,Deluxe,57"
+ },
+ {
+  "guid": "2af64b91-de12-48cf-a90e-2e5c4bcc9530",
+  "kind": "cab",
+  "name": "2x12 '57 Custom Twin-Amp",
+  "short": "2x12 '57 Custom Twin-Amp",
+  "keywords": "Fender,57,Custom,Twin,Amp,'57"
+ },
+ {
+  "guid": "59f2b03d-40c1-405b-aeea-38df617b49fa",
+  "kind": "cab",
+  "name": "1x15 '57 Custom Pro-Amp",
+  "short": "1x15 '57 Custom Pro-Amp",
+  "keywords": "Fender,'57,Custom,Pro,Amp,57"
+ },
+ {
+  "guid": "21a4eb35-fce4-482a-9199-ace3f4205ede",
+  "kind": "cab",
+  "name": "3x10 '57 Bandmaster",
+  "short": "3x10 '57 Bandmaster",
+  "keywords": "Fender,57,Bandmaster,'57"
+ },
+ {
+  "guid": "fa7d0a6a-23e9-4f05-a062-607f5cfe7dda",
+  "kind": "cab",
+  "name": "4x10 '65 Super Reverb",
+  "short": "4x10 '65 Super Reverb",
+  "keywords": "Fender,65,Super,Reverb,'65"
+ },
+ {
+  "guid": "151ace02-771b-44d1-afea-0ca3056c3b2c",
+  "kind": "cab",
+  "name": "1x15 '53 Bassman",
+  "short": "1x15 '53 Bassman",
+  "keywords": "Fender,53,Bassman,'53"
+ },
+ {
+  "guid": "6252f4e8-9ab0-4283-aa5f-aca9f09309ff",
+  "kind": "cab",
+  "name": "1x12 MB 150 S",
+  "short": "1x12 MB 150 S",
+  "keywords": "Galien-Krueger,Galien Krueger,MB 150 S"
+ },
+ {
+  "guid": "afe74c01-d70d-47ba-bfd5-4ac43ecaa954",
+  "kind": "cab",
+  "name": "2x12 Open T J120",
+  "short": "2x12 Open T J120",
+  "keywords": "Fender,Twin"
+ },
+ {
+  "guid": "3e1e42ab-294b-4816-953e-ef800bfdbbe6",
+  "kind": "cab",
+  "name": "2x12 Open SL",
+  "short": "2x12 Open SL",
+  "keywords": "Silvertone"
+ },
+ {
+  "guid": "17d311d6-440e-4d5b-a695-f74d55e986dd",
+  "kind": "cab",
+  "name": "2x15 Closed B J130",
+  "short": "2x15 Closed B J130",
+  "keywords": "Fender,Bassman"
+ },
+ {
+  "guid": "a55c9112-55bf-4fc2-845d-fd4ce59eb40c",
+  "kind": "cab",
+  "name": "2x15 Closed D J130",
+  "short": "2x15 Closed D J130",
+  "keywords": "Fender,Bassman"
+ },
+ {
+  "guid": "79818fe5-e89f-437b-86bc-de80ecea216d",
+  "kind": "cab",
+  "name": "4x12 Closed 25 C",
+  "short": "4x12 Closed 25 C",
+  "keywords": "Marshall,Celestion,25W"
+ },
+ {
+  "guid": "c4ea21cc-6444-4779-9eee-62d4bc085410",
+  "kind": "cab",
+  "name": "4x12 Closed 75 C",
+  "short": "4x12 Closed 75 C",
+  "keywords": "Marshall,Celestion,75W"
+ },
+ {
+  "guid": "0f086cfd-b793-4b69-894a-b69d4c32154b",
+  "kind": "cab",
+  "name": "4x12 Closed J120",
+  "short": "4x12 Closed J120",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "846d771b-3037-4d47-90c7-30e33e32af6f",
+  "kind": "cab",
+  "name": "122",
+  "short": "122",
+  "keywords": "Leslie,122"
+ },
+ {
+  "guid": "09baf8f5-28ab-4ff9-aa9e-871bde32e4b7",
+  "kind": "cab",
+  "name": "122A",
+  "short": "122A",
+  "keywords": "Leslie,122A"
+ },
+ {
+  "guid": "9edd8e4c-c515-4f9e-8009-54b742bb2ab2",
+  "kind": "cab",
+  "name": "147",
+  "short": "147",
+  "keywords": "Leslie,147"
+ },
+ {
+  "guid": "8af34f84-74ea-456e-b930-ba51d4d439c4",
+  "kind": "cab",
+  "name": "3300W",
+  "short": "3300W",
+  "keywords": "Leslie,3300W"
+ },
+ {
+  "guid": "800668a2-d6b6-4a4b-9cf7-f599c54ca364",
+  "kind": "cab",
+  "name": "G37",
+  "short": "G37",
+  "keywords": "Leslie,G37"
+ },
+ {
+  "guid": "6ea5141d-9c8d-4ecd-be53-c472a1d7af41",
+  "kind": "cab",
+  "name": "Studio 12",
+  "short": "Studio 12",
+  "keywords": "Leslie,Studio 12"
+ },
+ {
+  "guid": "82409e48-b67c-4762-8256-963f43240ccc",
+  "kind": "cab",
+  "name": "1x12 Mark III",
+  "short": "1x12 Mark III",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Mark III,Mark 3,Mark"
+ },
+ {
+  "guid": "d004a94e-14b6-4e92-80eb-89aa306f0008",
+  "kind": "cab",
+  "name": "2x12 Rectifier Horizontal",
+  "short": "2x12 Rectifier Horizontal",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Recto,Horizontal"
+ },
+ {
+  "guid": "849b3340-9e28-411f-9faf-e99b7b2bfb36",
+  "kind": "cab",
+  "name": "4x12 Recto Traditional Slant",
+  "short": "4x12 Traditional Slant",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Traditional,Slant"
+ },
+ {
+  "guid": "356da432-3493-4403-ac2d-761a28855638",
+  "kind": "cab",
+  "name": "2x12 TransAtlantic TA-30",
+  "short": "2x12 TransAtlantic TA-30",
+  "keywords": "Mesa/Boogie,Mesa/Boogie,TransAtlantic,TA-30,TA,30"
+ },
+ {
+  "guid": "8c6c0893-9f50-492c-ac1d-4773fd697638",
+  "kind": "cab",
+  "name": "1x12 Mark IV",
+  "short": "1x12 Mark IV",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Mark IV,Mark 4,Mark"
+ },
+ {
+  "guid": "16b2e136-c230-4598-9931-5b913efb76e6",
+  "kind": "cab",
+  "name": "2x12 PPC 212",
+  "short": "2x12 PPC 212",
+  "keywords": "Orange,PPC212,PPC,212"
+ },
+ {
+  "guid": "e49d0a85-bcde-4d98-801c-24166a47c8a1",
+  "kind": "cab",
+  "name": "1x12 PPC 112",
+  "short": "1x12 PPC 112",
+  "keywords": "Orange,PPC112,PPC,112"
+ },
+ {
+  "guid": "33238dfe-a58a-4b2c-a5a7-23388006e414",
+  "kind": "cab",
+  "name": "1x12 Tiny Terror",
+  "short": "1x12 Tiny Terror",
+  "keywords": "Orange,Tiny Terror,Tiny,Terror"
+ },
+ {
+  "guid": "1d1c171f-7380-4727-8bd6-c63021db9dd6",
+  "kind": "cab",
+  "name": "2x12 AD 30",
+  "short": "2x12 AD 30",
+  "keywords": "Orange,AD30,AD,30"
+ },
+ {
+  "guid": "f5e43052-b042-4f7c-b49d-a96c6571a4ce",
+  "kind": "cab",
+  "name": "2x12 PPC OB",
+  "short": "2x12 PPC OB",
+  "keywords": "Orange,OBC,OBC410,410"
+ },
+ {
+  "guid": "0c2f1129-e09d-4510-9624-7c8b05f188cf",
+  "kind": "cab",
+  "name": "1x15 OBC 115",
+  "short": "1x15 OBC 115",
+  "keywords": "Orange,OBC,115,OBC115"
+ },
+ {
+  "guid": "c4af1d27-afd0-426f-9c96-e2f65378b93a",
+  "kind": "cab",
+  "name": "4x10 OBC 410",
+  "short": "4x10 OBC 410",
+  "keywords": "Orange,OBC,410,OBC410"
+ },
+ {
+  "guid": "fb54d283-dfc2-402e-8c76-87713387d770",
+  "kind": "cab",
+  "name": "8x10 OBC 810",
+  "short": "8x10 OBC 810",
+  "keywords": "Orange,OBC810,OBC,810"
+ },
+ {
+  "guid": "4edd00f5-1dc0-4130-a3bb-7eb608e834ab",
+  "kind": "cab",
+  "name": "4x12 PPC 412",
+  "short": "4x12 PPC 412",
+  "keywords": "Orange,PPC,412,PPC412"
+ },
+ {
+  "guid": "c97bc69c-c02d-4cce-b19d-859b72833550",
+  "kind": "cab",
+  "name": "4x12 1960AV",
+  "short": "4x12 1960AV",
+  "keywords": "Marshall,1960,1960BV,AV"
+ },
+ {
+  "guid": "936efc52-2172-4faf-9be5-e8f45244a2b9",
+  "kind": "cab",
+  "name": "4x12 1960BV",
+  "short": "4x12 1960BV",
+  "keywords": "Marshall,1960BV,1960,SL"
+ },
+ {
+  "guid": "bcec521d-c918-4af6-98be-b50b644ac3dd",
+  "kind": "cab",
+  "name": "1x12 Open Vintage",
+  "short": "1x12 Open Vintage",
+  "keywords": "Fender,'65,Deluxe,65"
+ },
+ {
+  "guid": "55ca6af1-4c70-44e8-957e-4f07cc6861b9",
+  "kind": "cab",
+  "name": "1x15 Bass Vintage",
+  "short": "1x15 Bass Vintage",
+  "keywords": "Ampeg,B15"
+ },
+ {
+  "guid": "8e98245b-fd88-48b4-8951-2d6171c717ce",
+  "kind": "cab",
+  "name": "2x12 Closed Vintage",
+  "short": "2x12 Closed Vintage",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "9fa8c924-6543-4085-b55b-58b99aada17e",
+  "kind": "cab",
+  "name": "4x10 Open Vintage",
+  "short": "4x10 Open Vintage",
+  "keywords": "Fender,SuperReverb,Super,Reverb"
+ },
+ {
+  "guid": "445c0a64-c729-4502-b7c4-91e211a7fc21",
+  "kind": "cab",
+  "name": "4x12 Closed Vintage",
+  "short": "4x12 Closed Vintage",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "7c0b8ce1-cbb4-4e5b-9973-a572143ddb2b",
+  "kind": "cab",
+  "name": "4x12 Brit 8000",
+  "short": "4x12 Brit 8000",
+  "keywords": ""
+ },
+ {
+  "guid": "a54d97da-cd7f-4742-acba-45cb2688c8c9",
+  "kind": "cab",
+  "name": "4x12 Brit 9000",
+  "short": "4x12 Brit 9000",
+  "keywords": "Marshall,1960A,Lead,VIntage,T75"
+ },
+ {
+  "guid": "cd231131-d053-4193-bd88-7bbd14144680",
+  "kind": "cab",
+  "name": "4x12 Brit 30",
+  "short": "4x12 Brit 30",
+  "keywords": "Marshall,1960A,Lead,VIntage,V30"
+ },
+ {
+  "guid": "c6dc5147-0436-482f-9a8d-070ccea23c46",
+  "kind": "cab",
+  "name": "4x12 Brit Silver",
+  "short": "4x12 Brit Silver",
+  "keywords": "Marshall,2551A,Lead,VIntage,T75"
+ },
+ {
+  "guid": "6dfb576f-b549-4dd4-ac79-1021bcb53bb2",
+  "kind": "cab",
+  "name": "4x12 Red Pig",
+  "short": "4x12 Red Pig",
+  "keywords": "Marshall,Major,T75"
+ },
+ {
+  "guid": "9644a358-408c-4b1e-9948-806e19e076f3",
+  "kind": "cab",
+  "name": "1x12 Combo",
+  "short": "1x12 Combo",
+  "keywords": "Marshall,Valvestate"
+ },
+ {
+  "guid": "736a416f-dc96-4781-9ef3-5559fd2e7d17",
+  "kind": "cab",
+  "name": "1x12 MB II",
+  "short": "1x12 MB II",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Mark II,Mark 2, Mark"
+ },
+ {
+  "guid": "46e8ee66-4ff8-44c6-945d-3a2dfe1323e9",
+  "kind": "cab",
+  "name": "1x12 MB III",
+  "short": "1x12 MB III",
+  "keywords": "Mesa/Boogie,Mesa,Boogie,Mark III,Mark 3,Mark"
+ },
+ {
+  "guid": "7b8ece5b-4912-4b3d-ad88-05e43245d7fc",
+  "kind": "cab",
+  "name": "1x12 Open Modern",
+  "short": "1x12 Open Modern",
+  "keywords": "VHT,Pitbull"
+ },
+ {
+  "guid": "3c9256bb-9b75-4dd2-8d49-c9236eedfcb9",
+  "kind": "cab",
+  "name": "2x12 Gry British Vint",
+  "short": "2x12 Gry British Vint",
+  "keywords": "Vox,AC30"
+ },
+ {
+  "guid": "67f95a0d-34e8-4206-b321-3e57c8d1b407",
+  "kind": "cab",
+  "name": "4x12 Closed Modern",
+  "short": "4x12 Closed Modern",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "ff9cad13-059d-46bf-815a-d8f851c410d4",
+  "kind": "cab",
+  "name": "4x12 Modern M 1",
+  "short": "4x12 Modern M 1",
+  "keywords": "Marshall,JCM800,JCM,800"
+ },
+ {
+  "guid": "8b147712-d44d-4564-a40f-fe288110ea6c",
+  "kind": "cab",
+  "name": "4x12 Metal T 1",
+  "short": "4x12 Metal T 1",
+  "keywords": "Mesa/Boogie,Mesa,Boogie"
+ },
+ {
+  "guid": "81866d8a-1072-4bcd-adce-861f842f4e5c",
+  "kind": "cab",
+  "name": "4x12 Vintage M 1",
+  "short": "4x12 Vintage M 1",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "f27bb786-76cd-472f-ad96-e329e50f32f7",
+  "kind": "cab",
+  "name": "4x12 Satch Green",
+  "short": "4x12 Satch Green",
+  "keywords": "Marshall"
+ },
+ {
+  "guid": "d14d5e54-70fe-4494-b32a-9f3c3a899b03",
+  "kind": "cab",
+  "name": "4x12 Satch 60",
+  "short": "4x12 Satch 60",
+  "keywords": "Marshall,1960B,G12T-75,Celestion"
+ },
+ {
+  "guid": "d29f1cfa-816b-4e72-bc30-f4153801e956",
+  "kind": "cab",
+  "name": "Boston Cab Sim",
+  "short": "Boston Cab Sim",
+  "keywords": "Boston,X100"
+ },
+ {
+  "guid": "69299c55-ffb5-4cb7-9f45-0d73504b77d5",
+  "kind": "cab",
+  "name": "4x10 NY410",
+  "short": "4x10 NY410",
+  "keywords": "Aguilar,DB410"
+ },
+ {
+  "guid": "10d30877-da5f-44c8-becb-c5476e9451a0",
+  "kind": "cab",
+  "name": "Custom IR",
+  "short": "Custom IR",
+  "keywords": ""
+ },
+ {
+  "guid": "fcb2aa61-ccd5-4e6b-bbfc-45339c1c4352",
+  "kind": "cab",
+  "name": "1x12 California Tweed",
+  "short": "California Tweed",
+  "keywords": "California,Tweed,1x12,Mesa,Boogie"
+ },
+ {
+  "guid": "3729cfa2-7196-497d-ab74-b7b43ced9031",
+  "kind": "cab",
+  "name": "2x12 California Tweed",
+  "short": "California Tweed",
+  "keywords": "California,Tweed,2x12,Mesa,Boogie"
+ },
+ {
+  "guid": "bf1f8d6a-b62a-4549-b151-2f6dee40cbd3",
+  "kind": "cab",
+  "name": "2x12 Road King",
+  "short": "Road King",
+  "keywords": "Road,King,2x12,Mesa,Boogie"
+ },
+ {
+  "guid": "0046ce65-9631-4ef4-989c-b03e355eb87b",
+  "kind": "cab",
+  "name": "4x12 Road King Black",
+  "short": "Road King Black",
+  "keywords": "Road,King,4x12,Mesa,Boogie,Black"
+ },
+ {
+  "guid": "165ebde0-15c5-4b18-8edf-1bac27968c72",
+  "kind": "cab",
+  "name": "4x12 Road King Vintage",
+  "short": "Road King Vintage",
+  "keywords": "Road,King,4x12,Mesa,Boogie,Vintage"
+ },
+ {
+  "guid": "773b8ea7-b54a-4a3c-99df-ffbbf6d29271",
+  "kind": "fx",
+  "name": "Empty",
+  "short": "Empty",
+  "keywords": ""
+ },
+ {
+  "guid": "e11b1dc5-1f7d-42ad-af30-0539b3646b3c",
+  "kind": "fx",
+  "name": "Delay",
+  "short": "Delay",
+  "keywords": "AmpliTube,Delay"
+ },
+ {
+  "guid": "48e7b721-d57a-4c34-813b-95d8091d5eda",
+  "kind": "fx",
+  "name": "EchoMan",
+  "short": "EchoMan",
+  "keywords": "Electro Harmonix,Memory Man,Electro-Harmonix"
+ },
+ {
+  "guid": "907ecdf1-15be-4f41-b56d-2705e7bb89ae",
+  "kind": "fx",
+  "name": "EP Tape Echo",
+  "short": "EP Echo",
+  "keywords": "Maestro,Echoplex"
+ },
+ {
+  "guid": "96b57f95-4380-444a-8c0a-fbcc9bef1dd9",
+  "kind": "fx",
+  "name": "TapDelay",
+  "short": "TapDelay",
+  "keywords": "Tap Delay,AmpliTube"
+ },
+ {
+  "guid": "58dbec22-58e0-464c-8c04-91fb9d9973e2",
+  "kind": "fx",
+  "name": "BigPig",
+  "short": "BigPig",
+  "keywords": "Electro Harmonix,Electro-Harmonix,Big Muff, Pi"
+ },
+ {
+  "guid": "305c9b6b-04cf-4673-b58a-e62afb4fefcb",
+  "kind": "fx",
+  "name": "Crusher",
+  "short": "Crusher",
+  "keywords": "AmpliTube,Crusher"
+ },
+ {
+  "guid": "5e65abef-82eb-4995-b911-d5eca4f8291e",
+  "kind": "fx",
+  "name": "Diode Overdrive",
+  "short": "Diode",
+  "keywords": "AmpliTube,Diode Overdrive"
+ },
+ {
+  "guid": "510f6d25-6ec4-417b-bf58-0f8028209cce",
+  "kind": "fx",
+  "name": "Distortion",
+  "short": "Distortion",
+  "keywords": "Boss,DS1,DS-1"
+ },
+ {
+  "guid": "395ed825-f3e8-40c1-8d69-34d8b23c9100",
+  "kind": "fx",
+  "name": "Feedback",
+  "short": "Feedback",
+  "keywords": "Boss,DF2,DF-2"
+ },
+ {
+  "guid": "1910832b-2b47-46ff-b14c-46ec168e50e6",
+  "kind": "fx",
+  "name": "Metal Distortion",
+  "short": "Metal Dist",
+  "keywords": "Boss,MT2,MT-2"
+ },
+ {
+  "guid": "e5c8acd3-3771-4df9-8d2e-ee33c8dd3d21",
+  "kind": "fx",
+  "name": "Metal Distortion 2",
+  "short": "Metal Dist 2",
+  "keywords": "Boss,HM2,HM-2"
+ },
+ {
+  "guid": "fd627f5e-ba11-4082-b546-a4f0b05985ff",
+  "kind": "fx",
+  "name": "Overdrive",
+  "short": "Overdrive",
+  "keywords": "Boss,SD-1,SD1"
+ },
+ {
+  "guid": "fa1de2e2-102b-4edf-b3b5-23ceaeddedf0",
+  "kind": "fx",
+  "name": "OverScream",
+  "short": "OverScream",
+  "keywords": "Ibanez,Tube Screamer"
+ },
+ {
+  "guid": "9b672f82-2832-4134-8db7-5cb9147c69a3",
+  "kind": "fx",
+  "name": "PROdrive",
+  "short": "PROdrive",
+  "keywords": "ProCo,RAT"
+ },
+ {
+  "guid": "c8b142b0-4480-4d79-bc5c-f0232440ce05",
+  "kind": "fx",
+  "name": "The Ambass'dor",
+  "short": "Ambass'dor",
+  "keywords": "Marshall,Guv'Nor"
+ },
+ {
+  "guid": "5478981b-b18a-469f-81e7-a3e228cc9d50",
+  "kind": "fx",
+  "name": "Compressor",
+  "short": "Compressor",
+  "keywords": "AmpliTube,Compressor"
+ },
+ {
+  "guid": "26c75920-d4bf-4e5e-900f-f78c70e06c17",
+  "kind": "fx",
+  "name": "Dcomp",
+  "short": "Dcomp",
+  "keywords": "MXR,Dynacomp"
+ },
+ {
+  "guid": "8d7ff76e-9273-46b6-95d5-3d7bd667fff2",
+  "kind": "fx",
+  "name": "7 Band Graphic",
+  "short": "7 Band",
+  "keywords": "AmpliTube,Graphic,EQ"
+ },
+ {
+  "guid": "babadeaf-9c28-4641-8fa9-d7366a3238a2",
+  "kind": "fx",
+  "name": "10 Band Graphic",
+  "short": "10 Band",
+  "keywords": "MXR,10 Band Equalizer"
+ },
+ {
+  "guid": "77a321dd-69e1-4474-be07-d8a97e78bd1f",
+  "kind": "fx",
+  "name": "Envelope Filter",
+  "short": "Env Filter",
+  "keywords": "AmpliTube,Envelope Filter"
+ },
+ {
+  "guid": "390c602d-5834-417d-bf0c-cafe544c5869",
+  "kind": "fx",
+  "name": "LFO Filter",
+  "short": "LFO Filter",
+  "keywords": "AmpliTune,LFO Filter"
+ },
+ {
+  "guid": "327d6d53-b6cb-4d33-bdaf-620fb52c20ec",
+  "kind": "fx",
+  "name": "Rezo",
+  "short": "Rezo",
+  "keywords": "AmpliTube,Rezo"
+ },
+ {
+  "guid": "25425c78-31db-48f4-ad57-09f41e0e1291",
+  "kind": "fx",
+  "name": "Step Filter",
+  "short": "Step Filter",
+  "keywords": "AmpliTube,Step Filter"
+ },
+ {
+  "guid": "6482748e-9382-4ad6-b284-5c29ee50f2d7",
+  "kind": "fx",
+  "name": "Wah",
+  "short": "Wah",
+  "keywords": "AmpliTube,Wah,Cry Baby,CryBaby"
+ },
+ {
+  "guid": "2de5239a-78d6-4a01-82e6-2ea3afb60501",
+  "kind": "fx",
+  "name": "Wah 10",
+  "short": "Wah10",
+  "keywords": "Ibanez,WH-10"
+ },
+ {
+  "guid": "bc86a019-ffd5-4b71-8bfe-5913e3d58d7c",
+  "kind": "fx",
+  "name": "Wah 46",
+  "short": "Wah 46",
+  "keywords": "Vox,Wah,V846"
+ },
+ {
+  "guid": "02cd5797-10d8-4ffa-b4f4-438b93028941",
+  "kind": "fx",
+  "name": "Wah 47",
+  "short": "Wah 47",
+  "keywords": "Vox,Wah,V847"
+ },
+ {
+  "guid": "0332d916-2ab2-4b7d-98c4-73a80a42b3b1",
+  "kind": "fx",
+  "name": "Nu-Tron III",
+  "short": "Nu-Tron III",
+  "keywords": "Musitronics,Mu-Tron,Automatic Wah"
+ },
+ {
+  "guid": "8beec4ce-fb43-4f81-935a-3b5cb3695c8b",
+  "kind": "fx",
+  "name": "Class Fuzz",
+  "short": "Class Fuzz",
+  "keywords": "Roger Mayer,Classic Fuzz"
+ },
+ {
+  "guid": "6c3ff0bf-b840-47f3-83d3-66816763097f",
+  "kind": "fx",
+  "name": "Fuzz Age",
+  "short": "Fuzz Age",
+  "keywords": "Arbiter,Fuzz Face"
+ },
+ {
+  "guid": "09ac5b94-f238-4e4c-914e-ba7662f280d9",
+  "kind": "fx",
+  "name": "Fuzz Age 2",
+  "short": "Fuzz Age 2",
+  "keywords": "Arbiter,Fuzz Face"
+ },
+ {
+  "guid": "0679dea3-2588-4d9d-8d0d-ef3762f1f478",
+  "kind": "fx",
+  "name": "FuzzOne",
+  "short": "FuzzOne",
+  "keywords": "Maestro,FuzzTone"
+ },
+ {
+  "guid": "aa74a915-a1fe-4f54-a8a8-5297c3e09b56",
+  "kind": "fx",
+  "name": "Octa-V",
+  "short": "Octa-V",
+  "keywords": "Roger Mayer,Octavia"
+ },
+ {
+  "guid": "b0f5949f-4825-4202-92a0-c5817f493116",
+  "kind": "fx",
+  "name": "RightFuzz",
+  "short": "RightFuzz",
+  "keywords": "Mosrite,Fuzzrite"
+ },
+ {
+  "guid": "64e7c1cd-b860-40c7-930b-6d820b1ffa77",
+  "kind": "fx",
+  "name": "XS Fuzz",
+  "short": "XS Fuzz",
+  "keywords": "Roger Mayer,Axis Fuzz"
+ },
+ {
+  "guid": "ae6177c2-27c2-4463-a06a-357408bb2082",
+  "kind": "fx",
+  "name": "Analog Flanger",
+  "short": "An Flanger",
+  "keywords": "Boss,BF-2,BF2"
+ },
+ {
+  "guid": "bc6a9f33-ac11-41f8-973d-0327d4f3e018",
+  "kind": "fx",
+  "name": "Chorus",
+  "short": "Chorus",
+  "keywords": "AmpliTube,Chorus"
+ },
+ {
+  "guid": "2a9ef349-fb29-4e66-99a9-cc66d10192cc",
+  "kind": "fx",
+  "name": "Chorus-1",
+  "short": "Chorus-1",
+  "keywords": "Roland,Boss,CE-1,CE1"
+ },
+ {
+  "guid": "8a878202-9126-4d20-8e73-374e178312f4",
+  "kind": "fx",
+  "name": "Electric Flanger",
+  "short": "El Flanger",
+  "keywords": "Electro-Harmonix,Electro,Harmonix,Electric Mistress"
+ },
+ {
+  "guid": "7ccf016f-e540-4e46-a124-8f19ce5ab2b1",
+  "kind": "fx",
+  "name": "Flanger",
+  "short": "Flanger",
+  "keywords": "AmpliTube,Flanger"
+ },
+ {
+  "guid": "4e4d82f9-224a-4ffb-9994-97ef8285c315",
+  "kind": "fx",
+  "name": "Metal Flanger",
+  "short": "Met Flanger",
+  "keywords": "MXR,Flanger,117"
+ },
+ {
+  "guid": "50378f09-a919-4dee-9bbe-c242403a52a2",
+  "kind": "fx",
+  "name": "Opto Tremolo",
+  "short": "Opto Trem",
+  "keywords": "Fender,Opto-Tremolo,Opto,Tremolo"
+ },
+ {
+  "guid": "a4ed5e25-707d-40ef-9846-64eeb820aeea",
+  "kind": "fx",
+  "name": "Phaze Nine",
+  "short": "Phaze Nine",
+  "keywords": "MXR,Phase 90"
+ },
+ {
+  "guid": "cc424097-15e5-47d3-abb9-3925073ac22b",
+  "kind": "fx",
+  "name": "Phazer10",
+  "short": "Phazer10",
+  "keywords": "MXR,Phaser 100"
+ },
+ {
+  "guid": "0ef53d8f-2dd5-4acd-95f8-e8652ae31240",
+  "kind": "fx",
+  "name": "Small Phazer",
+  "short": "Small Phazer",
+  "keywords": "Electro-Harmonix,Electro,Harmonix,Small Stone"
+ },
+ {
+  "guid": "a6d48956-a0e5-4d63-9c22-b5b38604d2a5",
+  "kind": "fx",
+  "name": "Uni-V",
+  "short": "Uni-V",
+  "keywords": "Univox,Uni-Vibe,Uni,Vibe"
+ },
+ {
+  "guid": "46f09ab5-ffd9-4c5b-8eec-681f880d4530",
+  "kind": "fx",
+  "name": "Harmonator",
+  "short": "Harmonator",
+  "keywords": "AmpliTune,Harmonator"
+ },
+ {
+  "guid": "994770ae-ebb4-4ca8-884e-374f88fa3db0",
+  "kind": "fx",
+  "name": "Octav",
+  "short": "Octav",
+  "keywords": "BOSS,OC-2,OC,2"
+ },
+ {
+  "guid": "e2b29e5c-33a0-41f0-9d54-dc749d371fe0",
+  "kind": "fx",
+  "name": "Pitch Shifter",
+  "short": "Pitch Shifter",
+  "keywords": "AmpliTube,Pitch Shifter"
+ },
+ {
+  "guid": "9b8e89e2-2959-41b2-90eb-dc5de12964d0",
+  "kind": "fx",
+  "name": "Wharmonator",
+  "short": "Wharmonator",
+  "keywords": "DigiTech,Whammy"
+ },
+ {
+  "guid": "71fe6e6d-5879-42a7-9a31-6093ecee2a1c",
+  "kind": "fx",
+  "name": "Acoustic Sim",
+  "short": "Acoustic Sim",
+  "keywords": "AmpliTube,Acoustic,Sim"
+ },
+ {
+  "guid": "de12969a-31cc-4985-b4cf-289d2970823d",
+  "kind": "fx",
+  "name": "Volume",
+  "short": "Volume",
+  "keywords": "AmpliTube,Volume"
+ },
+ {
+  "guid": "66410529-1158-4d6e-a33a-474541a64571",
+  "kind": "fx",
+  "name": "Step Slicer",
+  "short": "Step Slicer",
+  "keywords": "AmpliTube,Step,Slicer"
+ },
+ {
+  "guid": "ca453f6e-7af5-4e90-90df-ff954b17ecc2",
+  "kind": "fx",
+  "name": "Swell",
+  "short": "Swell",
+  "keywords": "AmpliTube,Swell"
+ },
+ {
+  "guid": "1d665fde-1a62-42a1-be6d-bad9bbe5df3d",
+  "kind": "fx",
+  "name": "SVX-OD",
+  "short": "SVX-OD",
+  "keywords": "Ampeg,SCP-OD,Overdrive"
+ },
+ {
+  "guid": "9afc331b-c0c3-4592-b03f-c97f8d911e34",
+  "kind": "fx",
+  "name": "SVX-OCT",
+  "short": "SVX-OCT",
+  "keywords": "Ampeg,SCP-OCT,Octaver"
+ },
+ {
+  "guid": "ed2c3a06-d304-496b-b031-7725a3d27eea",
+  "kind": "fx",
+  "name": "Analog Chorus",
+  "short": "An Chorus",
+  "keywords": "Ampeg,Analog Chorus"
+ },
+ {
+  "guid": "b756e0c1-7685-4b38-bccc-b74c7febd868",
+  "kind": "fx",
+  "name": "Analog Delay",
+  "short": "An Delay",
+  "keywords": "Ampeg,Analog Delay"
+ },
+ {
+  "guid": "01cadfae-3ced-4ea6-8676-29a7e6c920b2",
+  "kind": "fx",
+  "name": "Bass Wah",
+  "short": "Bass Wah",
+  "keywords": "Ampeg,Bass,Wah"
+ },
+ {
+  "guid": "8a24aa96-f0ae-4e1c-a534-6671e245a690",
+  "kind": "fx",
+  "name": "SVX Compressor",
+  "short": "SVX Comp",
+  "keywords": "Ampeg,Compressor"
+ },
+ {
+  "guid": "15b140e0-3e02-4adc-a9c4-c652960e60f9",
+  "kind": "fx",
+  "name": "SVX Envelope Filter",
+  "short": "SVX Env Filter",
+  "keywords": "Ampeg,Enevelope,Filter"
+ },
+ {
+  "guid": "7b1dc197-a4ac-41cc-8b1e-d8ed4102f432",
+  "kind": "fx",
+  "name": "SVX Volume",
+  "short": "SVX Volume",
+  "keywords": "Ampeg,Volume"
+ },
+ {
+  "guid": "590df33c-23a6-4d35-bd49-b5b589ffd248",
+  "kind": "fx",
+  "name": "Star Gate",
+  "short": "Star Gate",
+  "keywords": "Brian May,Gate"
+ },
+ {
+  "guid": "97c9c8d9-2f26-4126-98f7-64fbc60765ca",
+  "kind": "fx",
+  "name": "Red Special",
+  "short": "Red Special",
+  "keywords": "Brian May,Red Special"
+ },
+ {
+  "guid": "382fd7fe-b60f-440b-aed8-3dae6e9e94c6",
+  "kind": "fx",
+  "name": "Treble Booster",
+  "short": "T Booster",
+  "keywords": "KAT,Treble,Booster"
+ },
+ {
+  "guid": "23c22c20-42ec-472f-84cf-2ae6b20f6f3b",
+  "kind": "fx",
+  "name": "May Wah",
+  "short": "May Wah",
+  "keywords": "Dunlop,Cry Baby"
+ },
+ {
+  "guid": "92605dfc-4716-49ef-944f-fd8c86d76bb2",
+  "kind": "fx",
+  "name": "FOX Phaser",
+  "short": "FOX Phaser",
+  "keywords": "fOXX,Foot Phaser"
+ },
+ {
+  "guid": "53d32ff2-4726-40d8-93ef-70f23fd36b73",
+  "kind": "fx",
+  "name": "6 Band EQ",
+  "short": "6 Band EQ",
+  "keywords": "MXR,6,band,EQ"
+ },
+ {
+  "guid": "07bbabf3-09b7-4042-ad30-5a62ff6b1a0c",
+  "kind": "fx",
+  "name": "Pre EQ 3",
+  "short": "Pre EQ 3",
+  "keywords": "Furman,PQ-3"
+ },
+ {
+  "guid": "5aa37004-52de-4846-bb7b-1816d98562de",
+  "kind": "fx",
+  "name": "Dime Noise Gate",
+  "short": "Dime Gate",
+  "keywords": "Rocktron,Hush IIB"
+ },
+ {
+  "guid": "27cd0940-620d-401c-abe2-c9d541673cf6",
+  "kind": "fx",
+  "name": "Dime Wah",
+  "short": "Dime Wah",
+  "keywords": "Dunlop,Cry Baby,GCB95"
+ },
+ {
+  "guid": "b3703de8-ff21-4f1e-aa89-364eeed3cb57",
+  "kind": "fx",
+  "name": "Flanger Doubler",
+  "short": "Fl Doubler",
+  "keywords": "MXR,Flanger Doubler"
+ },
+ {
+  "guid": "01648ef1-6369-4170-81a3-90dd20451260",
+  "kind": "fx",
+  "name": "Blender",
+  "short": "Blender",
+  "keywords": "Fender,Blender"
+ },
+ {
+  "guid": "01776ae8-8442-4633-b5f7-6bfdaf423ccb",
+  "kind": "fx",
+  "name": "Fender Volume",
+  "short": "Fender Volume",
+  "keywords": "Fender,Volume"
+ },
+ {
+  "guid": "75f96017-8a09-41fd-9979-75bf8bf81645",
+  "kind": "fx",
+  "name": "Fender Wah",
+  "short": "Wah",
+  "keywords": "Fender,Cyber-Twin,SE,Wah,Cyber,Twin"
+ },
+ {
+  "guid": "a58d91b0-d7c5-4d3d-8a9a-5c8b75335502",
+  "kind": "fx",
+  "name": "Fuzz Wah",
+  "short": "Fuzz Wah",
+  "keywords": "Fender,Fuzz Wah,Fuzz,Wah"
+ },
+ {
+  "guid": "6178531f-d021-43c0-8922-858ffa085746",
+  "kind": "fx",
+  "name": "Phaser",
+  "short": "Phaser",
+  "keywords": "Fender,Phaser "
+ },
+ {
+  "guid": "187eb9ab-7ae6-4797-954b-079de09e26bb",
+  "kind": "fx",
+  "name": "Tremolo",
+  "short": "Tremolo",
+  "keywords": "Fender,Tremolo,Tube"
+ },
+ {
+  "guid": "ad9d0a70-7a59-4fef-ace5-c592764e3749",
+  "kind": "fx",
+  "name": "'63 Reverb",
+  "short": "'63 Reverb",
+  "keywords": "Fender,'63,Reverb"
+ },
+ {
+  "guid": "8bbfc5b9-bf29-4a55-8211-ca21dcfda8bf",
+  "kind": "fx",
+  "name": "Tape Echo",
+  "short": "Tape Echo",
+  "keywords": "Fender,Cyber-Twin,SE,Tape Echo,Cyber,Twin"
+ },
+ {
+  "guid": "f5edced9-6dfc-4851-8651-f81f5423d210",
+  "kind": "fx",
+  "name": "Fender Compressor",
+  "short": "Fender Comp",
+  "keywords": "Fender,Cyber-Twin,SE,compressor,Cyber Twin"
+ },
+ {
+  "guid": "7c499158-084f-49b1-9543-f7e9acc122e0",
+  "kind": "fx",
+  "name": "OCD",
+  "short": "OCD",
+  "keywords": "Fulltone,OCD"
+ },
+ {
+  "guid": "487cd1a4-834e-45b2-b5be-6a424cc6a123",
+  "kind": "fx",
+  "name": "Contour Wah",
+  "short": "Contour Wah",
+  "keywords": "Morley,Contour Wah"
+ },
+ {
+  "guid": "16daf2e6-1c56-4abe-97c9-1fffe2b22bb2",
+  "kind": "fx",
+  "name": "Power Grid",
+  "short": "Power Grid",
+  "keywords": "Seymour Duncan,Power Grid"
+ },
+ {
+  "guid": "96ae9a18-1c2b-48cc-843a-851adb43c091",
+  "kind": "fx",
+  "name": "Shape Shifter",
+  "short": "Shape Shifter",
+  "keywords": "Seymour Duncan,Shape Shifter"
+ },
+ {
+  "guid": "4468f4f7-0068-4b8b-ac2b-99e13113fe2d",
+  "kind": "fx",
+  "name": "DDelay",
+  "short": "DDelay",
+  "keywords": "Boss,DD-3,DD3"
+ },
+ {
+  "guid": "77f0f320-cc4e-44be-9ffe-2f0b679434ae",
+  "kind": "fx",
+  "name": "Booster",
+  "short": "Booster",
+  "keywords": "MXR,CAE,MC401,Boost,Line,Driver"
+ },
+ {
+  "guid": "d3e05ec0-2c7b-498a-adc0-b263e853ad30",
+  "kind": "fx",
+  "name": "Gate",
+  "short": "Gate",
+  "keywords": "MXR,Smart Gate"
+ },
+ {
+  "guid": "967e57ac-b67d-4b97-942e-aca407e306e0",
+  "kind": "fx",
+  "name": "OctoBlue",
+  "short": "OctoBlue",
+  "keywords": "MXR,Blue Box,Octave Fuzz"
+ },
+ {
+  "guid": "5f3947b1-6a09-4570-9f9c-1cc53a7fd88f",
+  "kind": "fx",
+  "name": "X-Chorus",
+  "short": "X-Chorus",
+  "keywords": "MXR,M134"
+ },
+ {
+  "guid": "88863a3a-cfe3-4e86-b735-1303c511bf5f",
+  "kind": "fx",
+  "name": "WahDist",
+  "short": "WahDist",
+  "keywords": "Dunlop,Slash,Signature,Wah,SW95"
+ },
+ {
+  "guid": "1d03a910-c5a3-461e-a43a-485ddf3d84ef",
+  "kind": "fx",
+  "name": "Moller",
+  "short": "Moller",
+  "keywords": "T-Rex,Moller"
+ },
+ {
+  "guid": "e5644c95-e382-4cfe-9c1f-85451017771d",
+  "kind": "fx",
+  "name": "Mudhoney",
+  "short": "Mudhoney",
+  "keywords": "T-Rex,Mudhoney"
+ },
+ {
+  "guid": "bf72ebc2-a539-4cd2-9204-2d91e9d573df",
+  "kind": "fx",
+  "name": "Replica",
+  "short": "Replica",
+  "keywords": "T-Rex,Replica"
+ },
+ {
+  "guid": "b1ad4a5d-1ad2-4b32-8532-945b869409e3",
+  "kind": "fx",
+  "name": "Nirvana",
+  "short": "Nirvana",
+  "keywords": "Wampler,Nirvana,Chorus,Vibrato"
+ },
+ {
+  "guid": "8a96f6a6-49af-41fb-ab36-a62a18f17def",
+  "kind": "fx",
+  "name": "Pinnacle Deluxe",
+  "short": "Pin Deluxe",
+  "keywords": "Wampler,Pinnacle Deluxe"
+ },
+ {
+  "guid": "86875e91-6fbd-4198-a45c-a06119e6a967",
+  "kind": "fx",
+  "name": "Seek Trem",
+  "short": "Seek Trem",
+  "keywords": "Z.Vex,Seek Trem"
+ },
+ {
+  "guid": "0ba47121-179c-4d42-bbb6-c3e81bb4f7af",
+  "kind": "fx",
+  "name": "Seek Wah",
+  "short": "Seek Wah",
+  "keywords": "Z.Vex,Seek Wah"
+ },
+ {
+  "guid": "ecc79add-83b7-46ae-896a-3f1c02ece992",
+  "kind": "fx",
+  "name": "Satch Wah",
+  "short": "Satch Wah",
+  "keywords": "VOX,JS-WH,Big,Bad,Wah"
+ },
+ {
+  "guid": "67f25e2b-1c3f-40ff-9ad2-635d782416af",
+  "kind": "fx",
+  "name": "Satch Dist",
+  "short": "Satch Dist",
+  "keywords": "Boss,DS-1,DS1"
+ },
+ {
+  "guid": "fc48618d-3dc3-4d3a-9183-fa3362bd277d",
+  "kind": "fx",
+  "name": "Satch Overdrive",
+  "short": "Satch Drive",
+  "keywords": "Boss,OD-1,OD1"
+ },
+ {
+  "guid": "be3bb897-6e7d-4d9a-ba58-8a034919dc3b",
+  "kind": "fx",
+  "name": "Tube Overdrive",
+  "short": "Tube Drive",
+  "keywords": "Chandler,Tube,Driver"
+ },
+ {
+  "guid": "84de10c4-22cf-4e69-9c2d-b7fbc7a8cea2",
+  "kind": "fx",
+  "name": "Satch Octave",
+  "short": "Satch Octave",
+  "keywords": "Ultimate,Octave"
+ },
+ {
+  "guid": "28bb2c33-0bdf-44f7-9274-2eca934cbbff",
+  "kind": "fx",
+  "name": "SSTE",
+  "short": "SSTE",
+  "keywords": "Fulltone,SSTE,Solid State,Tape,Echo"
+ },
+ {
+  "guid": "d36a32bf-200c-4906-93b9-0aa91cd1f579",
+  "kind": "fx",
+  "name": "AmpLess",
+  "short": "AmpLess",
+  "keywords": "Tech21,Sansamp"
+ },
+ {
+  "guid": "dbeca376-df39-45c1-b63e-3ee55b747b00",
+  "kind": "fx",
+  "name": "VariDiode+",
+  "short": "VariDiode+",
+  "keywords": "MXR,Distortion+"
+ },
+ {
+  "guid": "0455f997-43ca-4c9b-9269-286a19d10d48",
+  "kind": "fx",
+  "name": "Noise Gate",
+  "short": "Gate",
+  "keywords": ""
+ },
+ {
+  "guid": "6db46983-d9ff-4ebf-a1eb-d59789bdd501",
+  "kind": "fx",
+  "name": "X-VIBE",
+  "short": "X-VIBE",
+  "keywords": "80-Chorus,Chorus-1,Solina,String Ensemble,Chorus-X,Roland,RS,60-Vibe,Univox,Uni-Vibe,MXR,Phase 90,Phazer-9,Phazer-10,Phaser 100,Phazer-CL,Fox,fOXX,Foot Phaser,Electro-Harmonix,Small Stone,Electric Mistress,Electric,Stone,Doubler,Flanger Doubler,Metallic,Flanger 117,Rotary,Tremolo,Step Slicer,Step-Slicer,Step Filter,Step-Filter,Modulation,X-GEAR"
+ },
+ {
+  "guid": "b0b9f092-704a-4232-bac4-c13b4cda902a",
+  "kind": "fx",
+  "name": "X-DRIVE",
+  "short": "X-DRIVE",
+  "keywords": "BOSS,MT-2,MT2,Marshall,Guv'Nor,ProCo,RAT,DS-1,DS1,SD-1,SD1,Ibanez,Tube Screamer,TS9,MXR,Distortion+,Blue Box,Roger Mayer,Octavia,Arbiter,Fuzz Face,Electro-Harmonix,Big Muff,Pi,Modern,Metal,Monarch,Cat,Orange,Yellow,Green,Diode,Blue,Booster,H-Boost,Crush,OctoFuzz,Purple,FuzzAce,Big-Fuzz,Distortion,X-GEAR"
+ },
+ {
+  "guid": "3889d7a5-4131-4c1d-b94e-6d37dcedefc4",
+  "kind": "fx",
+  "name": "X-SPACE",
+  "short": "X-SPACE",
+  "keywords": "Shimmer,Hall,Room,Chamber,Church,Plate,Spring,Swell,Gate,Reverse,Early-Ref,Extreme,Ethereal,Bloom,Magnetic,Reverb,X-GEAR"
+ },
+ {
+  "guid": "063668e9-2af7-4a21-a554-abb1ff51a913",
+  "kind": "fx",
+  "name": "X-TIME",
+  "short": "X-TIME",
+  "keywords": "Delay,X-GEAR,Vintage Tape,Vtg-Tape,Mod-Tape,Analog,Digital,Ping-Pong,Pattern,Dual,Reverse,Rev-Pong,Swell,Duck,Pitch,Harm,Dirty,SlapBack,Arctic"
+ },
+ {
+  "guid": "88477400-4035-411e-ac42-62d91f6bd233",
+  "kind": "fx",
+  "name": "TONEX Stomp",
+  "short": "TONEX Stomp",
+  "keywords": "Pedal"
+ },
+ {
+  "guid": "b592ab1d-0de9-4814-8d7c-9d96ffe558db",
+  "kind": "fx",
+  "name": "Oil Can Delay",
+  "short": "Oil Can Delay",
+  "keywords": "Morley,EVO-1"
+ },
+ {
+  "guid": "1636cd4e-e31f-4817-be9c-244f3dfbe77d",
+  "kind": "fx",
+  "name": "Power Wah Fuzz",
+  "short": "Power Wah Fuzz",
+  "keywords": "Morley,PWF"
+ },
+ {
+  "guid": "7307c816-856f-438b-a381-45edf43bee0b",
+  "kind": "fx",
+  "name": "Compressor",
+  "short": "Compressor",
+  "keywords": "Fender,Compressor"
+ },
+ {
+  "guid": "0f304b4d-65b9-4347-9f44-fcaa8509efaf",
+  "kind": "fx",
+  "name": "Pitch Shift",
+  "short": "Pitch Shift",
+  "keywords": "Fender,Pitch Shift"
+ },
+ {
+  "guid": "3c8d23d7-959a-4479-b9c2-46af9a77ba46",
+  "kind": "fx",
+  "name": "'63 Reverb",
+  "short": "'63 Reverb",
+  "keywords": "Fender,Reverb"
+ },
+ {
+  "guid": "9fa5b238-d7d0-47ac-a2e3-6e4e11761261",
+  "kind": "fx",
+  "name": "Sine Flange",
+  "short": "Sine Flange",
+  "keywords": "Fender,Sine Flange"
+ },
+ {
+  "guid": "a8a839aa-35e1-4fac-8834-a0a1701c63d8",
+  "kind": "fx",
+  "name": "Tape Echo",
+  "short": "Tape Echo",
+  "keywords": "Fender,Tape,Echo"
+ },
+ {
+  "guid": "cee174c4-821c-4b92-8cb4-86c38c433668",
+  "kind": "fx",
+  "name": "Triangle Chorus",
+  "short": "Tr Chorus",
+  "keywords": "Fender,Triangle,Chorus"
+ },
+ {
+  "guid": "5a6dfdc0-69d2-4e84-a84c-e500a0d75505",
+  "kind": "fx",
+  "name": "Wah",
+  "short": "Wah",
+  "keywords": "Fender,Wah"
+ },
+ {
+  "guid": "14fd2d3b-a81d-4850-a2a6-9e94b7351059",
+  "kind": "fx",
+  "name": "TERC",
+  "short": "TERC",
+  "keywords": "Fulltone,TERC,That 80s Rack Chorus"
+ },
+ {
+  "guid": "aecfbde7-4f23-44ca-9f58-b0a110f0ea7a",
+  "kind": "fx",
+  "name": "Black 76",
+  "short": "Black 76",
+  "keywords": "UREI,1176"
+ },
+ {
+  "guid": "179cdb9f-d2bf-4ee4-9172-94f2dc57a724",
+  "kind": "fx",
+  "name": "EQ-81",
+  "short": "EQ-81",
+  "keywords": "Neve,EQ-81,EQ,81"
+ },
+ {
+  "guid": "69dc5617-6455-4916-a0d5-a5f5138811b3",
+  "kind": "fx",
+  "name": "Hall Reverb",
+  "short": "Hall",
+  "keywords": "AmpliTube,Hall,Reverb"
+ },
+ {
+  "guid": "8996879a-e9db-4d7e-a2a7-fd6d30c07144",
+  "kind": "fx",
+  "name": "Inverse Reverb",
+  "short": "Inverse",
+  "keywords": "AmpliTube,Inverse,Reverb"
+ },
+ {
+  "guid": "5726816c-1af2-41f2-8427-7e045f85c95b",
+  "kind": "fx",
+  "name": "Plate Reverb",
+  "short": "Plate",
+  "keywords": "AmpliTube,Plate,Reverb"
+ },
+ {
+  "guid": "0755ca4e-ebb0-4507-a4e5-b5412667f9b2",
+  "kind": "fx",
+  "name": "Room Reverb",
+  "short": "Room",
+  "keywords": "Room,Reverb,AmpliTube"
+ },
+ {
+  "guid": "ae881acd-227c-418e-a0b4-8463ef2b6461",
+  "kind": "fx",
+  "name": "Model 670",
+  "short": "Model 670",
+  "keywords": "Fairchild,670"
+ },
+ {
+  "guid": "205ef910-f937-4d2b-a02f-a8483a3339a4",
+  "kind": "fx",
+  "name": "Saturator-X",
+  "short": "Sat-X",
+  "keywords": "AmpliTube,Saturator,X"
+ },
+ {
+  "guid": "5550afaf-263b-458b-98ef-4db90bb2f219",
+  "kind": "fx",
+  "name": "Vintage EQ1-A",
+  "short": "V. EQ1-A",
+  "keywords": "Pultec,EQP-1A"
+ },
+ {
+  "guid": "719106ad-5c84-4f94-a9db-eb3264281314",
+  "kind": "fx",
+  "name": "White 2A",
+  "short": "White 2A",
+  "keywords": "LA-2A,Teletronix"
+ },
+ {
+  "guid": "1520c0ae-a27f-4b36-a73f-942f9cd3e262",
+  "kind": "fx",
+  "name": "Shimmer Reverb",
+  "short": "Shimmer",
+  "keywords": "AmpliTube,Shimmer,Reverb"
+ },
+ {
+  "guid": "1189979a-db5d-4dc1-9228-7bd974d8a8c5",
+  "kind": "fx",
+  "name": "Digital Delay",
+  "short": "Digital",
+  "keywords": "AmpliTube,Digital,Delay"
+ },
+ {
+  "guid": "c11388bb-6326-4766-a440-ea9fa3f82425",
+  "kind": "fx",
+  "name": "Digital Flanger",
+  "short": "DigitalF",
+  "keywords": "AmpliTube,Digital,Flanger"
+ },
+ {
+  "guid": "02643125-de84-4c94-b214-4d300652332b",
+  "kind": "fx",
+  "name": "Analog Chorus",
+  "short": "Chorus",
+  "keywords": "AmpliTube,Analog,Chorus"
+ },
+ {
+  "guid": "1edbb450-d048-11dc-95ff-0800200c9a66",
+  "kind": "fx",
+  "name": "Digital Chorus",
+  "short": "D-Chorus",
+  "keywords": "AmpliTube,Digital,Chorus"
+ },
+ {
+  "guid": "59ab0817-b168-4bdc-b837-e3cba1efb2dd",
+  "kind": "fx",
+  "name": "Digital Reverb",
+  "short": "D-Reverb",
+  "keywords": "AmpliTube,Digital,Reverb"
+ },
+ {
+  "guid": "b66b51c2-d9a3-4909-b7e0-cd1e51636e97",
+  "kind": "fx",
+  "name": "GraphicEQ",
+  "short": "EQ",
+  "keywords": "AmpliTube,Graphic,EQ"
+ },
+ {
+  "guid": "fe891a4f-6098-423d-b8dd-3213373b990c",
+  "kind": "fx",
+  "name": "Stereo Enhancer",
+  "short": "Enhancer",
+  "keywords": "AmpliTube,Stereo,Enhancer"
+ },
+ {
+  "guid": "99c5d753-57e3-40a4-9612-04623ac61289",
+  "kind": "fx",
+  "name": "Rotary Speaker",
+  "short": "Rotary",
+  "keywords": "AmpliTube,Rotary,Speaker"
+ },
+ {
+  "guid": "d0211742-18e6-4fdb-9efa-3d72e4ae515b",
+  "kind": "fx",
+  "name": "Tube Compressor",
+  "short": "Compressor",
+  "keywords": "AmpliTube,Tube,Compressor"
+ },
+ {
+  "guid": "9f1147a6-302f-48f3-a5bc-26cc5d399a8b",
+  "kind": "fx",
+  "name": "Parametric EQ 3",
+  "short": "Parametric EQ 3",
+  "keywords": "AmpliTube,Parametric,EQ"
+ },
+ {
+  "guid": "845b672b-255f-4edf-9e67-68b607dcf63a",
+  "kind": "fx",
+  "name": "Pitch Shifter",
+  "short": "Pitch Shifter",
+  "keywords": "AmpliTube,Pitch,Shifter"
+ },
+ {
+  "guid": "1e27e673-20fe-474e-a438-d85a9bc566b4",
+  "kind": "fx",
+  "name": "Swell",
+  "short": "Swell",
+  "keywords": "AmpliTube,Swell"
+ },
+ {
+  "guid": "fb5d2469-05f6-4a44-9576-41ae232c9385",
+  "kind": "fx",
+  "name": "Step Filter",
+  "short": "Step Filter",
+  "keywords": "AmpliTube,Step,Filter"
+ },
+ {
+  "guid": "4b91de5f-73c6-46d2-957b-6b9451abf050",
+  "kind": "fx",
+  "name": "Step Slicer",
+  "short": "Step Slicer",
+  "keywords": "AmpliTube,Step,Slicer"
+ },
+ {
+  "guid": "e2e5495c-5ac3-405f-9fdd-b73670d413c0",
+  "kind": "fx",
+  "name": "Rezo",
+  "short": "Rezo",
+  "keywords": "AmpliTune,Rezo"
+ },
+ {
+  "guid": "647b8569-e3b4-48c3-b8a1-37c5f920e3f6",
+  "kind": "fx",
+  "name": "Harmonator",
+  "short": "Harmonator",
+  "keywords": "AmpliTube,Harmonator"
+ },
+ {
+  "guid": "6d48d2c6-a3e1-49d3-a5f5-173292c3585f",
+  "kind": "fx",
+  "name": "Tap Delay",
+  "short": "Tap Delay",
+  "keywords": "AmpliTube,Tap,Delay"
+ },
+ {
+  "guid": "02df7fb2-5418-46f2-8c80-7283a3871551",
+  "kind": "fx",
+  "name": "AM Modulator",
+  "short": "AM Mod",
+  "keywords": "AmpliTube,AM,Modulator"
+ },
+ {
+  "guid": "db51c05e-fc56-4347-81c4-be74dd9ec22e",
+  "kind": "fx",
+  "name": "AutoPan",
+  "short": "AutoPan",
+  "keywords": "AmpliTube,Auto,Pan"
+ },
+ {
+  "guid": "a7e2c155-6af8-40d5-8914-8446c46790b2",
+  "kind": "fx",
+  "name": "Filter Formant",
+  "short": "Formant",
+  "keywords": "AmpliTube,Filter,Formant"
+ },
+ {
+  "guid": "96ee1a4f-4090-4870-bd1a-1c3d908c3e63",
+  "kind": "fx",
+  "name": "Filter Phaser",
+  "short": "Phaser",
+  "keywords": "AmpliTube,Filter,Phaser"
+ },
+ {
+  "guid": "91caea60-f052-477a-b0d7-8b5520050813",
+  "kind": "fx",
+  "name": "FM Modulator",
+  "short": "FM Mod",
+  "keywords": "AmpliTube,FM,Modulator"
+ },
+ {
+  "guid": "95c36693-f913-4fc5-b60f-6b1732103cee",
+  "kind": "fx",
+  "name": "Tape Cassette",
+  "short": "Cassette",
+  "keywords": "AmpliTube,Tape,Cassette"
+ },
+ {
+  "guid": "ec1212e3-d949-4d91-a1dd-4bb6803f8432",
+  "kind": "fx",
+  "name": "EQ PG",
+  "short": "EQ PG",
+  "keywords": "API,560,Graphic,EQ"
+ },
+ {
+  "guid": "7511f3f3-cac1-476f-a1da-089556f62f58",
+  "kind": "fx",
+  "name": "Parametric EQ",
+  "short": "Parametric EQ",
+  "keywords": "AmpliTube,Parametric,EQ"
+ },
+ {
+  "guid": "fa35cf20-ec32-4482-963c-87b5534a3e08",
+  "kind": "fx",
+  "name": "Filter-C",
+  "short": "Filter-C",
+  "keywords": "AmpliTube,FIlter,C"
+ },
+ {
+  "guid": "f58b7298-6321-4cd9-814d-42116a056352",
+  "kind": "fx",
+  "name": "Filter-M",
+  "short": "Filter-M",
+  "keywords": "AmpliTube,FIlter,M"
+ },
+ {
+  "guid": "198e9bca-4466-4bc5-be66-dfbca98c8db0",
+  "kind": "fx",
+  "name": "Filter-O",
+  "short": "Filter-O",
+  "keywords": "AmpliTube,Filter,M"
+ },
+ {
+  "guid": "1877f1c9-002a-4c05-9433-31f05c864430",
+  "kind": "fx",
+  "name": "Filter-R",
+  "short": "Filter-R",
+  "keywords": "AmpliTube,Filter,R"
+ },
+ {
+  "guid": "1e41acc4-85af-4e84-bee4-eabc0be5fef1",
+  "kind": "mic",
+  "name": "Dynamic 57",
+  "short": "D 57",
+  "keywords": "Shure,SM57"
+ },
+ {
+  "guid": "565a6dcf-89df-4190-a552-c76d78bdab66",
+  "kind": "mic",
+  "name": "Vintage Dynamic 20",
+  "short": "VD 20",
+  "keywords": "AKG,D20"
+ },
+ {
+  "guid": "eb1d233a-8aec-4708-b42b-b4fd26397889",
+  "kind": "mic",
+  "name": "Dynamic 20",
+  "short": "D 20",
+  "keywords": "ElectroVoice,Electro,Voice,RE20"
+ },
+ {
+  "guid": "b216abec-6fae-4fcd-95fd-c89aacf60ee2",
+  "kind": "mic",
+  "name": "Dynamic 421",
+  "short": "D 421",
+  "keywords": "Sennheiser,MD421"
+ },
+ {
+  "guid": "c8fce7b6-deaf-461c-8628-5cfe82c15173",
+  "kind": "mic",
+  "name": "Dynamic 441",
+  "short": "D 441",
+  "keywords": "Sennheiser,MD441"
+ },
+ {
+  "guid": "373859a6-cfc1-4c2c-ab8c-35ddbfb8ee77",
+  "kind": "mic",
+  "name": "Dynamic 609",
+  "short": "D 609",
+  "keywords": "Sennheiser,e609,609"
+ },
+ {
+  "guid": "1425abc1-2525-4d85-bfbf-f40009c2f19c",
+  "kind": "mic",
+  "name": "Bottle 563",
+  "short": "Bottl",
+  "keywords": "Neuman,CMV,563"
+ },
+ {
+  "guid": "035c9475-312b-4f6e-87b4-c33aad7d5470",
+  "kind": "mic",
+  "name": "Condenser 12",
+  "short": "C 12",
+  "keywords": ""
+ },
+ {
+  "guid": "9f8a2c8c-aa21-43ab-a316-5084479de02e",
+  "kind": "mic",
+  "name": "Condenser 67",
+  "short": "C 67",
+  "keywords": "Neumann,U67"
+ },
+ {
+  "guid": "2b667232-0a83-4132-a18b-f51e71fa349c",
+  "kind": "mic",
+  "name": "Condenser 84",
+  "short": "C 84",
+  "keywords": "Neumann,KM84"
+ },
+ {
+  "guid": "9e444286-cab4-46a4-bfa3-a6d55b3ffcfb",
+  "kind": "mic",
+  "name": "Condenser 87",
+  "short": "C 87",
+  "keywords": "Neumann,U87"
+ },
+ {
+  "guid": "d78598e7-3fa4-46da-aadc-5a7733b7f896",
+  "kind": "mic",
+  "name": "Condenser 170",
+  "short": "C 170",
+  "keywords": "Neumann,TLM,170,TLM170"
+ },
+ {
+  "guid": "0f35a776-f6db-403d-930f-6b7f42fed749",
+  "kind": "mic",
+  "name": "Condenser 414",
+  "short": "C 414",
+  "keywords": "AKG,414,C414"
+ },
+ {
+  "guid": "8e0525ab-e522-41d3-870e-9da851c42167",
+  "kind": "mic",
+  "name": "MD1-b",
+  "short": "MD1-b",
+  "keywords": "Groove Tubes,MD1-b,MD1b"
+ },
+ {
+  "guid": "333890d1-62de-4f2a-a4c3-1ca0dd0d9196",
+  "kind": "mic",
+  "name": "Tube VM",
+  "short": "Tube",
+  "keywords": "Brauner,VM1"
+ },
+ {
+  "guid": "cf06582b-4b26-42ce-9491-e00e7ab2481e",
+  "kind": "mic",
+  "name": "Ribbon 121",
+  "short": "R 121",
+  "keywords": "Royer,121"
+ },
+ {
+  "guid": "f1869200-4515-4ab5-a690-096d142e548d",
+  "kind": "mic",
+  "name": "Ribbon 160",
+  "short": "R 160",
+  "keywords": "Beyerdynamic,M160"
+ },
+ {
+  "guid": "1cb1f17b-bc70-485d-bd8a-339e54eedac5",
+  "kind": "mic",
+  "name": "Velo-8",
+  "short": "Velo8",
+  "keywords": "Groove Tubes,Velo,8,Velo8"
+ },
+ {
+  "guid": "a3cc18b8-e9b4-49e3-b1ce-34c69b310b83",
+  "kind": "speaker",
+  "name": "American 12C",
+  "short": "American 12C",
+  "keywords": "Jensen,Italian,25W,25,12C"
+ },
+ {
+  "guid": "d2b5f9c3-e33d-442a-b14c-f65d84aed0f5",
+  "kind": "speaker",
+  "name": "American 12K",
+  "short": "American 12K",
+  "keywords": "Jensen,Italian,12K,25W"
+ },
+ {
+  "guid": "02079eab-6ff4-4741-961c-d95bb82b9662",
+  "kind": "speaker",
+  "name": "American Alnico",
+  "short": "American Alnico",
+  "keywords": "Jensen,Italian,12Q,25W"
+ },
+ {
+  "guid": "0b4e1019-fe2d-42c7-b229-2a29d4194543",
+  "kind": "speaker",
+  "name": "American Bulldog",
+  "short": "American Bulldog",
+  "keywords": "VHT,Pitbull,G-100-E"
+ },
+ {
+  "guid": "1a8ca2da-d643-4218-b82d-bf98921c0a9b",
+  "kind": "speaker",
+  "name": "Brit Vintage 8",
+  "short": "Brit Vintage 8",
+  "keywords": "Celstion,Vintage 30,V30"
+ },
+ {
+  "guid": "b413c57d-ca95-4177-8646-330ee16375c5",
+  "kind": "speaker",
+  "name": "Brit Vintage 16A",
+  "short": "Brit Vintage 16A",
+  "keywords": "Celestion,Vintage 30,V30"
+ },
+ {
+  "guid": "9422a3d9-5e6b-4c63-bc6d-b15fcbd99f09",
+  "kind": "speaker",
+  "name": "Brit Vintage 16B",
+  "short": "Brit Vintage 16B",
+  "keywords": "Celestion,Vintage 30,V30"
+ },
+ {
+  "guid": "674b563d-948e-4f33-98d1-8f8904096315",
+  "kind": "speaker",
+  "name": "Brit Anniversary 1",
+  "short": "Brit Anniversary 1",
+  "keywords": "Celestion,British,G12H"
+ },
+ {
+  "guid": "7f26988d-1b42-4e83-b125-87238b83c623",
+  "kind": "speaker",
+  "name": "Brit Anniversary 2",
+  "short": "Brit Anniversary 2",
+  "keywords": "Celestion,G12H"
+ },
+ {
+  "guid": "93ece316-161d-4a7d-b5c0-75a64a873b02",
+  "kind": "speaker",
+  "name": "Brit Silver",
+  "short": "Brit Silver",
+  "keywords": "Celestion,British,V12-60"
+ },
+ {
+  "guid": "8c9127bc-e65e-47f1-bfd6-c873fdbe822d",
+  "kind": "speaker",
+  "name": "Brit V3",
+  "short": "Brit V3",
+  "keywords": ""
+ },
+ {
+  "guid": "d9c445a5-0023-41f1-91b0-c066d4a45eb3",
+  "kind": "speaker",
+  "name": "Brit 100",
+  "short": "Brit 100",
+  "keywords": "Celestion,G12K-100,Fender"
+ },
+ {
+  "guid": "942153d2-81fb-4b08-9fc2-0e07a34e9ca7",
+  "kind": "speaker",
+  "name": "Brit 80",
+  "short": "Brit 80",
+  "keywords": "Celestion,G12-80"
+ },
+ {
+  "guid": "2dc1a3c4-6a20-4deb-a9cd-5e939ae1e1fa",
+  "kind": "speaker",
+  "name": "Brit V2",
+  "short": "Brit V2",
+  "keywords": "Celestion,V30,Mesa"
+ },
+ {
+  "guid": "5eca5662-178a-4038-85f7-caea56cef141",
+  "kind": "speaker",
+  "name": "Brit V1",
+  "short": "Brit V1",
+  "keywords": "Celestion,V30,Mesa"
+ },
+ {
+  "guid": "e372dd04-b11d-4958-8c29-0fbe341e97ca",
+  "kind": "speaker",
+  "name": "Brit 75",
+  "short": "Brit 75",
+  "keywords": "Celestion,G12T-75"
+ },
+ {
+  "guid": "aa7f635a-7c28-4116-a622-9675340f9fd8",
+  "kind": "speaker",
+  "name": "Brit Alnico B",
+  "short": "Brit Alnico B",
+  "keywords": "Celestion,G12,Alnico,Blue"
+ },
+ {
+  "guid": "96d52a22-64b8-495b-b0a5-c2571deb498f",
+  "kind": "speaker",
+  "name": "Brit Alnico G",
+  "short": "Brit Alnico G",
+  "keywords": "Celestion,G12,Alnico,Gold"
+ },
+ {
+  "guid": "492ec445-46cb-4379-8742-ddd231cf632a",
+  "kind": "speaker",
+  "name": "Brit Alnico S",
+  "short": "Brit Alnico S",
+  "keywords": "Celestion,G12,Alnico,Silver"
+ },
+ {
+  "guid": "7b2ac1f3-a2f1-478b-abce-98766d5e2cd8",
+  "kind": "speaker",
+  "name": "Brit Darkness",
+  "short": "Brit Darkness",
+  "keywords": "Celestion,MC-90"
+ },
+ {
+  "guid": "fc5bcd9e-edca-47b7-86e1-8803eb284b9c",
+  "kind": "speaker",
+  "name": "Brit T12G",
+  "short": "Brit T12G",
+  "keywords": "Celestion,G12T"
+ },
+ {
+  "guid": "a56188a9-a6bc-4373-903d-bbde779548f1",
+  "kind": "speaker",
+  "name": "Brit Green",
+  "short": "Brit Green",
+  "keywords": "Greenback,G12M"
+ },
+ {
+  "guid": "d61186a9-40d9-48d1-8891-94a5e6dcfc6b",
+  "kind": "speaker",
+  "name": "CV GT12-16",
+  "short": "CV GT12-16",
+  "keywords": "Carvin,GT12-16,GT12"
+ },
+ {
+  "guid": "8b9fc1ce-f012-4429-b728-f0e822a1329e",
+  "kind": "speaker",
+  "name": "California Red",
+  "short": "California Red",
+  "keywords": "JBL,D120F"
+ },
+ {
+  "guid": "4c176b93-da64-461b-b989-4d042c5475fc",
+  "kind": "speaker",
+  "name": "EV Darkness",
+  "short": "EV Darkness",
+  "keywords": "Electro Voice,Black Shadow Mesa,EVM 12L"
+ },
+ {
+  "guid": "d052f84c-a5fd-4a69-9d4b-d4fa68c155f2",
+  "kind": "speaker",
+  "name": "HiAmp",
+  "short": "HiAmp",
+  "keywords": "Fane,HiWatt"
+ },
+ {
+  "guid": "f755dce5-b300-4aae-8b07-adac9da35705",
+  "kind": "speaker",
+  "name": "Jazz 12",
+  "short": "Jazz 12",
+  "keywords": "Roland,JC120"
+ },
+ {
+  "guid": "a5cad4f1-d3b1-44ce-af6f-6b4c2094cddc",
+  "kind": "speaker",
+  "name": "Metal V 1200",
+  "short": "Metal V 1200",
+  "keywords": "Sheffield,1200"
+ },
+ {
+  "guid": "a13a9305-422c-4f2f-893f-a58dcdca4f2e",
+  "kind": "speaker",
+  "name": "Silver Alnico",
+  "short": "Silver Alnico",
+  "keywords": "Silver,Alnico"
+ },
+ {
+  "guid": "91e0a916-09a7-4704-b773-9023e3bda8d8",
+  "kind": "speaker",
+  "name": "Custom Fender",
+  "short": "Custom Fender",
+  "keywords": "Custom,Fender"
+ },
+ {
+  "guid": "d1ea0f3d-3e61-4188-8b83-d04f480334a1",
+  "kind": "speaker",
+  "name": "Darrell Panther",
+  "short": "Darrell Panther",
+  "keywords": ""
+ },
+ {
+  "guid": "13b53214-65e3-44ef-a4d7-9d29a1b10a3b",
+  "kind": "speaker",
+  "name": "American J40",
+  "short": "American J40",
+  "keywords": ""
+ },
+ {
+  "guid": "69049f79-6b89-4b5f-862d-6560a0fa2444",
+  "kind": "speaker",
+  "name": "American J100",
+  "short": "American J100",
+  "keywords": ""
+ }
+]

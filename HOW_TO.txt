@@ -1,0 +1,296 @@
+===========================================================
+  AT5 TONE LAB - HOW TO USE
+===========================================================
+
+AT5 Tone Lab is not affiliated with IK Multimedia.
+AmpliTube is a trademark of IK Multimedia Production srl.
+
+-----------------------------------------------------------
+GETTING STARTED
+-----------------------------------------------------------
+
+1. Unzip AT5-Tone-Lab.zip into a folder of its own, in your
+   Documents or on your Desktop. Not in Program Files: the
+   program writes its index and your version history beside
+   itself.
+
+2. Double-click "AT5 Tone Lab.exe".
+     OR
+   Run from source:  python at5_tone_lab.py
+
+3. The first start reads every preset AmpliTube can load,
+   which takes a few seconds. Later starts only read what
+   changed.
+
+If Windows SmartScreen warns about an unsigned program:
+More info, then Run anyway.
+
+If a box says "presets_dir does not exist", see SETUP below.
+
+-----------------------------------------------------------
+SETUP
+-----------------------------------------------------------
+
+tonelab_config.json, beside the program, says where the
+presets are. Open it in Notepad.
+
+  presets_dir     AmpliTube 5's Presets folder. The default
+                  is the usual one:
+                  ~/Documents/IK Multimedia/AmpliTube 5/Presets
+                  ~ is your user folder. If your Documents
+                  folder lives in OneDrive, write
+                  ~/OneDrive/Documents/IK Multimedia/AmpliTube 5/Presets
+
+  user_dirs       The folders that hold YOUR presets, relative
+                  to presets_dir. Those are editable. "." is
+                  the Presets folder itself - only the files
+                  directly in it, which is where AmpliTube
+                  saves your presets. Every other folder is
+                  treated as factory and opens read-only.
+                  Keep your presets in a sub-folder? Add its
+                  name:  [".", "My Tones"]
+
+  workspace_dirs  Extra folders outside AmpliTube to list and
+                  edit too. Usually empty.
+
+  house_rules     Leave it false.
+
+Save the file and start the program again.
+
+-----------------------------------------------------------
+THE WINDOW
+-----------------------------------------------------------
+
+  Left      LIBRARY   every preset, a search box, a Source
+                      filter, Compare and Batch
+  Middle    PRESET    the open preset: Chain, Mixer, Meta
+                      and XML tabs, and its parameters
+  Right     LINT      what looks wrong in the open preset
+            HISTORY   every version of it that was saved
+
+Every divider can be dragged. Window places, dividers and
+column widths come back at the next start.
+
+Press F1 at any time for the help window.
+
+-----------------------------------------------------------
+THE LIBRARY
+-----------------------------------------------------------
+
+Click a preset to open it. Ctrl+click or Shift+click selects
+several, for Compare and Batch.
+
+The Source list:
+  all        everything
+  mine       your presets, editable
+  factory    the presets that came with AmpliTube, read-only
+  workspace  the extra folders of tonelab_config.json
+
+The Lint column shows E (errors) and W (warnings) for each
+preset.
+
+SEARCHING
+
+Type in the search box. Plain words are looked up in the
+name and the content of the presets. Then:
+
+  amp:mesa           an amp of the live chain
+  cab:"brit 8000"    a cab (quotes when there is a space)
+  fx:delay           an effect
+  mic:57             a mic
+  ir:myfile          the file name of a custom IR
+  chain:Chain12      the chain layout
+  src:mine           mine, factory or workspace
+  tag:metal          any tag of the Meta tab
+  is:lint            presets with lint findings
+  is:customir  is:tonex  is:multiamp  is:broken
+  p:Drive>7          a parameter against a number
+                     (also >=  <  <=  =)
+
+A - in front excludes:  amp:mesa -fx:gate
+Terms combine:  tag:metal is:multiamp -fx:gate
+
+Esc empties the box. Ctrl+F comes back to it.
+
+-----------------------------------------------------------
+THE CHAIN
+-----------------------------------------------------------
+
+The Chain tab draws the preset as AmpliTube routes it:
+Input, Path A, Path B, Path C, Master.
+
+  Blue      an effect
+  Copper    an amp
+  Green     a cab
+  Grey      bypassed, or outside the live path of the
+            chain layout (you do not hear it)
+  Yellow    outline: the selected block
+  +6        an empty part of a section: 6 free slots
+
+  Click           select a block: its parameters come up
+                  under the chain
+  Double-click    bypass or enable a block. On the free part
+                  of a section: add gear
+  Right-click     move, replace or remove a block; add gear
+  Alt+Left/Right  move the selected block in its section
+  Ctrl+B          bypass or enable the selected block
+
+-----------------------------------------------------------
+PARAMETERS
+-----------------------------------------------------------
+
+Under the chain, the selected block's parameters.
+
+  Slider        drag it, or type a value and press Enter.
+                A decimal comma is fine.
+  Green stretch where the factory presets keep that knob
+                (5th to 95th percentile)
+  Tick          their median
+  median        sets the knob to that median
+  dB            linear gains are shown and typed in dB
+
+In a cab, the mics and speakers are picked by name. The
+preset still stores AmpliTube's GUID, exactly as AmpliTube
+writes it. Hover the box to see it.
+
+The other tabs:
+  Mixer   the studio mixer: level, pan and width of the DI
+          and of each cab's two mics, room and bus
+  Meta    the tags AmpliTube's browser filters on: Style,
+          Type, Sound character, Artist, keywords...
+  XML     the raw file, read-only
+
+-----------------------------------------------------------
+LINT
+-----------------------------------------------------------
+
+Lint lists what looks wrong in the open preset, while you
+edit it. Select a finding: the line under the list says what
+it is and how it gets fixed. "Show" selects its block.
+
+The Fix column:
+
+  auto        safe. "Fix all auto" applies every one of
+              them, and nothing you set is lost.
+  asks first  the fix deletes something (a parameter, an
+              amp's settings), so it asks before.
+  by hand     no automatic fix. The line under the list
+              says what to change.
+
+  R01  the file cannot be read                     by hand
+  R02  gear that is not in AmpliTube's catalogue   by hand
+  R03  a parameter no factory preset has           auto, or
+       for this gear                               asks first
+  R04  parameters this gear normally has are       auto
+       missing
+  R05  an amp carrying another amp's parameters    asks first
+  R06  a Custom IR cab without its IR data         by hand
+  R07  TONEX: its own cab and the cab section      auto
+       both on, or both off
+  R08  a value far outside the factory range       by hand
+  R09  the same GUID as another preset file        auto
+  R10  the Style or the Type tag is empty          by hand
+
+Nothing is written by a fix until you save.
+
+-----------------------------------------------------------
+SAVING
+-----------------------------------------------------------
+
+Ctrl+S, or Save. A window lists every change that is about
+to be written, with its value before and after. Add a note
+if you like, then Save.
+
+  Ctrl+Z / Ctrl+Y   undo, redo
+  Revert            drop every unsaved change
+  Ctrl+D (Fork)     copy the preset under a new name, with a
+                    new GUID, and open the copy
+
+Factory presets are read-only: fork one to work on a copy.
+
+IMPORTANT - AMPLITUBE
+When AmpliTube is running, it keeps the loaded preset in
+memory. After saving here, reload the preset in AmpliTube,
+or AmpliTube's next save of that preset overwrites yours.
+The status bar says whether AmpliTube is running, and the
+save window warns you.
+
+-----------------------------------------------------------
+HISTORY
+-----------------------------------------------------------
+
+Every save is kept. The History pane lists the versions of
+the open preset, newest first.
+
+  Restore   put the selected version back on disk. What it
+            replaces is kept too, so a restore can be undone
+            the same way
+  Diff      compare the selected version with the preset as
+            it is now (double-click does the same)
+  Fork      make a new preset out of the selected version
+  Keep      protect the selected version from any future
+            clean-up
+
+The first time Tone Lab sees one of your presets, it records
+it as a "baseline" version, so even the first save can be
+undone. A change made outside Tone Lab (by AmpliTube, for
+example) is recorded at the next start.
+
+-----------------------------------------------------------
+COMPARE
+-----------------------------------------------------------
+
+Select two presets in the library (Ctrl+click the second),
+then Compare. Both chains are drawn side by side, the blocks
+that differ outlined in red, and every parameter that
+differs is listed under them.
+
+-----------------------------------------------------------
+BATCH
+-----------------------------------------------------------
+
+Select several presets in the library, then Batch:
+
+  - fix a lint rule in all of them
+  - copy a section of the open preset into them
+  - set a tag
+
+A preview lists every preset that would be written and its
+changes. Nothing is written until Apply. The note you type
+goes into the history of each preset written.
+
+-----------------------------------------------------------
+KEYS
+-----------------------------------------------------------
+
+  Ctrl+F            search the library
+  Ctrl+S            review the changes and save
+  Ctrl+Z  Ctrl+Y    undo, redo
+  Ctrl+D            fork
+  Ctrl+B            bypass or enable the selected block
+  Alt+Left/Right    move the selected block
+  Ctrl+1 to Ctrl+4  Chain, Mixer, Meta, XML
+  F5                rescan the library
+  F1                help
+  Esc               empty the search box; close a dialog
+
+-----------------------------------------------------------
+FILES
+-----------------------------------------------------------
+
+Beside the program:
+
+  tonelab_config.json     where the presets are (you edit it)
+  data\                   the gear catalogue and the factory
+                          statistics (do not delete)
+  tonelab_index.sqlite    the library index (rebuilt if
+                          deleted)
+  tonelab_journal.sqlite  the version history
+  versions\               the saved versions themselves
+  tonelab_ui.json         window places and column widths
+
+Deleting tonelab_journal.sqlite and versions\ deletes your
+history. The presets themselves stay in AmpliTube's folder.
+
+Tone Lab never goes online, and never touches AmpliTube
+itself: it only reads and writes preset files.

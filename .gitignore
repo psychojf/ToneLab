@@ -1,0 +1,33 @@
+# Bytecode and virtual environments.
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# PyInstaller output. The .exe is published as a GitHub release, not committed.
+build/
+dist/
+AT5 Tone Lab.exe
+*.zip
+
+# What the app writes beside itself at run time: the library index, the version
+# journal, the saved versions and the window layout. All machine-specific.
+tonelab_index.sqlite*
+tonelab_journal.sqlite*
+versions/
+tonelab_ui.json
+
+# Leftovers of an interrupted write, and editor backups.
+*.tmp~
+*.bak
+
+# The test suite stays in the working copy: its fixtures are presets that are
+# not ours to publish.
+tests/
+.pytest_cache/
+
+# Editor and tooling state.
+.vscode/
+.idea/
+.claude/
+pyrightconfig.json
