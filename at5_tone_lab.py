@@ -15,7 +15,7 @@ import time
 import tkinter as tk
 import tkinter.font as tkfont
 from pathlib import Path
-from tkinter import messagebox, ttk
+from tkinter import filedialog, messagebox, ttk
 
 import at5core as core
 
@@ -599,7 +599,11 @@ class MainWindow:
         running.pack(side="right", padx=(0, 12), pady=4)
         self.light = tk.Label(bar, text="●", bg=COLORS["bg"], fg=COLORS["faint"], font=(FONT, 9))
         self.light.pack(side="right", padx=(18, 4))
-        ttk.Label(bar, textvariable=self.facts, style="Dim.Bar.TLabel").pack(side="right")
+        self.pc_findings = []
+        facts = ttk.Label(bar, textvariable=self.facts, style="Dim.Bar.TLabel")
+        facts.pack(side="right")
+        Tooltip(facts, lambda _e: ("ProgramChangePresetList.ik:\n" + "\n".join(f.message for f in self.pc_findings))
+                if self.pc_findings else "")
         self.message = ttk.Label(bar, textvariable=self.status, style="Bar.TLabel", anchor="w")
         self.message.pack(side="left", fill="x", expand=True, padx=12)
         for widget in (running, self.light):
@@ -753,7 +757,9 @@ class MainWindow:
     def refresh_status(self):
         total, flagged = self.bench.index.db.execute(
             "select count(*), sum((errors + warnings) > 0 or broken != '') from presets").fetchone()
-        self.facts.set(f"{total} presets, {flagged or 0} with lint findings")
+        self.pc_findings = self.bench.lint_pc()
+        pc = f", {len(self.pc_findings)} broken PC" if self.pc_findings else ""
+        self.facts.set(f"{total} presets, {flagged or 0} with lint findings{pc}")
         self.amp_state.set("AmpliTube: RUNNING - reload the preset there after saving" if self.amplitube
                            else "AmpliTube: not running")
         self.light.configure(fg=COLORS["warning" if self.amplitube else "faint"])
@@ -1284,13 +1290,13 @@ class ChainCanvas(tk.Canvas):
 
 
 class GearPicker(Dialog):
-    """Pick one gear of a kind ('fx' or 'amp') from the catalogue. result is its GUID, or None."""
-    TITLES = {"fx": "Pick an effect", "amp": "Pick an amp"}
+    """Pick one gear of a kind ('fx', 'amp' or 'cab') from the catalogue. result is its GUID, or None."""
+    TITLES = {"fx": "Pick an effect", "amp": "Pick an amp", "cab": "Pick a cabinet"}
 
     def __init__(self, parent, catalog, kind):
         super().__init__(parent, self.TITLES.get(kind, f"Pick {kind}"))
-        empty = core.norm_guid(core.EMPTY)
-        self.gears = sorted((g for key, g in catalog.by_guid.items() if g.kind == kind and key != empty),
+        skip = {core.norm_guid(core.EMPTY), core.norm_guid(core.CUSTOM_IR)}
+        self.gears = sorted((g for key, g in catalog.by_guid.items() if g.kind == kind and key not in skip),
                             key=lambda g: g.name.lower())
         self.shown = []
         self.query, self.count = tk.StringVar(), tk.StringVar()
@@ -1443,6 +1449,14 @@ class ChainTab:
         self.win.state.window(dialog, "window.gear")
         return run_dialog(dialog)
 
+    def pick_ir_open(self):
+        return filedialog.askopenfilename(parent=self.win.root, title="Load Custom IR",
+                                          filetypes=[("WAV impulse response", "*.wav"), ("All files", "*.*")])
+
+    def pick_ir_save(self, initial):
+        return filedialog.asksaveasfilename(parent=self.win.root, title="Export Custom IR", defaultextension=".wav",
+                                            initialfile=initial, filetypes=[("WAV audio", "*.wav")])
+
     def actions(self, section, index):
         """What can be done to a block or to a section, as [(label, callable)]."""
         s = self.win.session
@@ -1458,6 +1472,13 @@ class ChainTab:
                 lambda q: q.section(section).set("Bypass", "1" if on else "0")))]
             if section in core.AMP_SECTIONS:
                 out.append(("Replace amp...", lambda: self.replace_amp(section)))
+            elif section in core.CAB_SECTIONS:
+                out.append(("Replace cab...", lambda: self.replace_cab(section)))
+                out.append(("Load Custom IR...", lambda: self.load_ir(section)))
+                guid, cab = p.cab(section)
+                if (core.norm_guid(guid) == core.norm_guid(core.CUSTOM_IR) and cab is not None
+                        and cab.get("CustomIRBufferL") and cab.get("CustomIRBufferR")):
+                    out.append(("Export IR...", lambda: self.export_ir(section)))
             return out
         slot = p.slots(section)[index]
         out = [("Enable" if slot.bypassed else "Bypass",
@@ -1487,6 +1508,50 @@ class ChainTab:
             self.win.select_block(section, None)
             return True
         return False
+
+    def replace_cab(self, section):
+        guid = self.pick_gear("cab")
+        params = {k: v for k, v in self.win.bench.schema.cab_defaults(guid).items() if k != "Bypass"} if guid else {}
+        if guid and self.win.edit(lambda q: q.set_cab(section, guid, params)):
+            self.win.select_block(section, None)
+            return True
+        return False
+
+    def load_ir(self, section):
+        s = self.win.session
+        if s is None or not s.editable:
+            self.win.set_status("read-only preset: fork it first")
+            return False
+        path = self.pick_ir_open()
+        if not path:
+            return False
+        try:
+            left, right = core.read_wav_ir(path)
+        except (core.PresetError, OSError) as e:
+            self.win.set_status(f"refused: {e}")
+            return False
+        if self.win.edit(lambda q: q.set_custom_ir(section, Path(path).name, left, right)):
+            self.win.select_block(section, None)
+            return True
+        return False
+
+    def export_ir(self, section):
+        s = self.win.session
+        if s is None:
+            return False
+        _guid, cab = s.preset.cab(section)
+        raw_name = (cab.get("CustomIRName") if cab is not None else "") or f"{s.path.stem}_{section}.wav"
+        initial = raw_name if raw_name.lower().endswith(".wav") else f"{raw_name}.wav"
+        dest = self.pick_ir_save(initial)
+        if not dest:
+            return False
+        try:
+            s.preset.export_custom_ir(section, dest)
+        except (core.PresetError, OSError) as e:
+            self.win.inform("Cannot export IR", str(e))
+            return False
+        self.win.set_status(f"exported {Path(dest).name}", good=True)
+        return True
 
     def move(self, section, src, dst):
         if self.win.edit(lambda q: q.move_slot(section, src, dst)):
@@ -1846,8 +1911,10 @@ class Toolbar:
 
 @register(CENTER_TABS, "Mixer")
 class MixerTab:
-    """The Studio mixer as a grid: one line per channel strip, dormant cabs dimmed."""
+    """Preset Input/Output dB sliders on top, and the Studio mixer grid underneath."""
     TEXT, FLAGS = ("Level", "Pan", "Width", "PhaseDelay"), ("Mute", "Solo", "Phase")
+    IO_TIPS = {"Input": "Preset input trim before the chain, in dB (0 dB = unity gain).",
+               "Output": "Preset master output trim after RackMaster, in dB (0 dB = unity gain)."}
     TIPS = {"Strip": "The DI and, for each cab, its two microphones, its room and its bus.",
             "Level": "Level of the strip, in dB.", "Pan": "Pan of the strip, as AmpliTube stores it.",
             "Width": "Stereo width of the strip, as AmpliTube stores it.",
@@ -1855,7 +1922,12 @@ class MixerTab:
 
     def __init__(self, parent, win):
         self.win = win
-        self.cells, self.dormant = {}, set()
+        self.io, self.io_sliders, self.cells, self.dormant = {}, {}, {}, set()
+        levels = Section(parent, "Preset levels")
+        levels.pack(fill="x", pady=(0, 8))
+        levels.info.set("drag or type dB     tick: 0 dB unity gain")
+        self.io_frame = ttk.Frame(levels)
+        self.io_frame.pack(fill="x", padx=14, pady=10)
         card = Section(parent, "Studio mixer")
         card.pack(fill="both", expand=True)
         card.info.set("Enter, or leaving a cell, stores what was typed     dimmed: a cab outside the live path")
@@ -1863,12 +1935,39 @@ class MixerTab:
         self.frame.pack(fill="both", expand=True, padx=14, pady=12)
 
     def refresh(self):
-        for child in self.frame.winfo_children():
-            child.destroy()
-        self.cells, self.dormant = {}, set()
+        for holder in (self.io_frame, self.frame):
+            for child in holder.winfo_children():
+                child.destroy()
+        self.io, self.io_sliders, self.cells, self.dormant = {}, {}, {}, set()
         s = self.win.session
         if s is None:
             return
+        later = self.win.root.after_idle
+        for r, (which, raw_db) in enumerate((("Input", s.preset.input_db), ("Output", s.preset.output_db))):
+            shown = max(raw_db, -60.0)
+            lo, hi = min(-15.0, shown), max(15.0, shown)
+            initial = f"{shown:.4g}"
+            var = tk.StringVar(value=initial)
+            self.io[which] = var
+            lbl = ttk.Label(self.io_frame, text=which, width=14)
+            lbl.grid(row=r, column=0, sticky="w", padx=6, pady=3)
+            Tooltip(lbl, self.IO_TIPS[which])
+            slider = Slider(self.io_frame, lo, hi, shown, median=0.0,
+                            on_move=lambda v, sv=var: sv.set(f"{v:.4g}"),
+                            on_set=lambda _v, w=which, sv=var: later(lambda: self.commit_io(w, sv.get())))
+            slider.grid(row=r, column=1, sticky="w")
+            Tooltip(slider, self.IO_TIPS[which])
+            self.io_sliders[which] = slider
+            entry = ttk.Entry(self.io_frame, textvariable=var, width=9)
+            entry.grid(row=r, column=2, sticky="w", padx=6)
+            entry.bind("<Return>", lambda _e, w=which, sv=var: later(lambda: self.commit_io(w, sv.get())))
+            entry.bind("<FocusOut>", lambda _e, w=which, sv=var, init=initial:
+                       later(lambda: self.commit_io(w, sv.get())) if sv.get() != init else None)
+            ttk.Label(self.io_frame, text="dB", style="Dim.TLabel").grid(row=r, column=3, sticky="w", padx=2)
+            zero = ttk.Button(self.io_frame, text="0 dB", width=6, style="Small.TButton",
+                              command=lambda w=which: later(lambda: self.commit_io(w, 0.0)))
+            zero.grid(row=r, column=4, padx=8)
+            Tooltip(zero, f"Reset {which} to 0 dB (unity gain).")
         for col, title in enumerate(("Strip",) + self.TEXT + self.FLAGS):
             head = ttk.Label(self.frame, text=title, style="Column.TLabel")
             head.grid(row=0, column=col, sticky="w", padx=6, pady=(0, 6))
@@ -1903,6 +2002,24 @@ class MixerTab:
             if s is not None and var.get() != s.preset.section("Studio").get(f"{prefix}_{field}"):
                 self.win.root.after_idle(lambda: self.commit(prefix, field, var.get()))
         return send
+
+    def commit_io(self, which, raw):
+        """Store Preset Input or Output level in dB."""
+        try:
+            value = float(raw) if isinstance(raw, (int, float)) else core.parse_value(raw)
+        except ValueError as e:
+            self.win.set_status(str(e))
+            self.refresh()
+            return False
+        if not isinstance(value, float) or not (-120.0 <= value <= 60.0):
+            self.win.set_status(f"{which} takes a dB number between -120 and +60")
+            self.refresh()
+            return False
+        fn = (lambda p: p.set_input_db(value)) if which == "Input" else (lambda p: p.set_output_db(value))
+        if self.win.edit(fn):
+            return True
+        self.refresh()
+        return False
 
     def commit(self, prefix, field, text):
         """Store one mixer value. Levels are in dB, pans and flags as AmpliTube stores them."""
@@ -2219,8 +2336,8 @@ class HistoryPane:
         for label, command, tip in (
                 ("Restore", self.restore, "Put the selected version back on disk. What it replaces stays in the "
                                           "history, so this can be undone the same way."),
-                ("Diff", self.diff, "Compare the selected version with the preset as it is now, unsaved changes "
-                                    "included. A double-click on the version does the same."),
+                ("Diff", self.diff, "Compare one selected version with the preset as it is now, or Ctrl+click a "
+                                    "second version to compare the two. A double-click compares with now."),
                 ("Fork...", self.fork, "Make a new preset out of the selected version and open it."),
                 ("Keep", self.keep, "Mark the selected version as one to keep - or take the mark off: a kept "
                                     "version is protected from any future clean-up.")):
@@ -2230,13 +2347,13 @@ class HistoryPane:
         holder = ttk.Frame(parent)
         holder.pack(fill="both", expand=True, padx=8, pady=(8, 0))
         self.tree = ttk.Treeview(holder, columns=("when", "origin", "note"), show="headings", height=8,
-                                 selectmode="browse")
+                                 selectmode="extended")
         for col, title, width in (("when", "When", 122), ("origin", "Origin", 84), ("note", "Note", 140)):
             self.tree.heading(col, text=title, anchor="w")
             self.tree.column(col, width=width, anchor="w", stretch=col == "note")
         win.state.columns(self.tree, "columns.history")
         scrollbars(self.tree)
-        self.tree.bind("<Double-Button-1>", lambda e: self.diff() if self.tree.identify_row(e.y) else None)
+        self.tree.bind("<Double-Button-1>", self._double)
         Tooltip(self.tree, self.tip)
 
     def tip(self, event):
@@ -2263,7 +2380,23 @@ class HistoryPane:
         if not chosen:
             self.win.set_status("select a version first")
             return None
+        if len(chosen) > 1:
+            self.win.set_status("select a single version")
+            return None
         return self.rows[int(chosen[0])]
+
+    def _double(self, event):
+        row = self.tree.identify_row(event.y)
+        if row:
+            self.tree.selection_set(row)
+            self.diff()
+
+    @staticmethod
+    def _label(h):
+        return f"{h['ts'].replace('T', ' ')}  {h['origin']}"
+
+    def _load(self, h):
+        return core.Preset.from_bytes(self.win.bench.store.read_version(h["sha1"]), self.win.session.path)
 
     def restore(self):
         h, s = self.selected(), self.win.session
@@ -2284,12 +2417,19 @@ class HistoryPane:
         return True
 
     def diff(self):
-        """Compare the selected version with the preset as it is now, unsaved changes included."""
-        h, s = self.selected(), self.win.session
-        if h is None:
+        """Compare one selected version with now, or two selected versions (older vs newer) with each other."""
+        s = self.win.session
+        if s is None:
             return None
-        old = core.Preset.from_bytes(self.win.bench.store.read_version(h["sha1"]), s.path)
-        return open_diff(self.win, old, s.preset, f"{h['ts'].replace('T', ' ')}  {h['origin']}", "now")
+        chosen = sorted((int(i) for i in self.tree.selection()), reverse=True)   # rows are newest-first
+        if len(chosen) == 1:
+            h = self.rows[chosen[0]]
+            return open_diff(self.win, self._load(h), s.preset, self._label(h), "now")
+        if len(chosen) == 2:
+            old, new = self.rows[chosen[0]], self.rows[chosen[1]]
+            return open_diff(self.win, self._load(old), self._load(new), self._label(old), self._label(new))
+        self.win.set_status("select one or two versions to compare")
+        return None
 
     def fork(self):
         h, s = self.selected(), self.win.session
@@ -2510,14 +2650,16 @@ HELP = (
         ("Preset", "In the middle: the open preset, with its Chain, Mixer, Meta and XML tabs. Nothing is written "
                    "before Save, and every save shows what it is about to write."),
         ("Lint", "On the right: what looks wrong in the open preset, as it is being edited."),
-        ("History", "Under it: every version that was saved. Any of them can be compared, restored or forked."),
+        ("History", "Under it: every version that was saved. Select one to compare with now, or Ctrl+click two to "
+                    "compare them with each other. Any version can be restored or forked."),
         ("Batch", "One operation on every preset selected in the library: fix what lint found, copy a section of "
                   "the open preset into them, or set a tag. Each is picked from a list and previewed before "
                   "anything is written."))),
     ("The chain", (
         ("Click", "Select a block: its parameters come up under the chain."),
         ("Double-click", "Bypass or enable a block. On the free part of a section: add gear."),
-        ("Right-click", "Move, replace or remove a block; add gear to a section."),
+        ("Right-click", "Move, replace or remove a block; add gear to a section; load or export a Custom IR .wav on "
+                        "a cab."),
         ("Colours", "Blue is an effect, copper an amp, green a cab. Grey is bypassed, or outside the live path of "
                     "the chain layout. The yellow outline is the selected block; a red one, in a comparison, a "
                     "block that differs."))),
@@ -2562,7 +2704,8 @@ HELP = (
         ("R07", "TONEX: its own cab and the cab section both on, or both off."),
         ("R08", "A value far outside the range of the factory presets."),
         ("R09", "The same GUID as another preset file."),
-        ("R10", "The Style or the Type tag is empty."))),
+        ("R10", "The Style or the Type tag is empty."),
+        ("R11", "A slot of ProgramChangePresetList.ik points to a missing preset file."))),
     ("Saving", (
         ("Factory presets", "They are read-only. Fork one to work on a copy."),
         ("AmpliTube", "When it is running it keeps the loaded preset in memory: reload the preset there after "

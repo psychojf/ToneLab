@@ -13,6 +13,7 @@ import math
 import os
 import re
 import sqlite3
+import struct
 import subprocess
 import sys
 import uuid
@@ -33,6 +34,19 @@ HERE = app_dir()
 EMPTY = "773b8ea7-b54a-4a3c-99df-ffbbf6d29271"
 CUSTOM_IR = "10d30877-da5f-44c8-becb-c5476e9451a0"
 TONEX = "25818891-3084-4feb-bd06-7a37d7221bcf"
+TONEX_STOMP = "88477400-4035-411e-ac42-62d91f6bd233"
+DEFAULT_SPEAKER = "942153d281fb4b089fc20e07a34e9ca7"
+IR_SR, IR_SAMPLES = 44100, 2048
+_JUCE_B64 = ".ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+"
+_JUCE_IDX = {c: i for i, c in enumerate(_JUCE_B64)}
+CUSTOM_IR_DEFAULTS = {
+    "HighLevel": "0.77", "RoomType": "Hall", "RoomMicType": "Condenser 87",
+    "Mic0Angle": "0", "Mic1Angle": "0", "Mic0XAxis": "0", "Mic1XAxis": "0",
+    "Mic0YAxis": "0", "Mic1YAxis": "0", "Mic0Distance": "0", "Mic1Distance": "0",
+    "Mic0Speaker": "0", "Mic1Speaker": "1", "GUILoadComplete": "0",
+    "LowPass": "20000", "HiPass": "20", "Phase": "0", "CabSize": "0.5",
+    "Tilt": "0.5", "Delay": "0", "Volume": "-20", "CustomIRCabID": "0",
+}
 
 SLOT_SECTIONS = ("StompA1", "StompA2", "StompStereo", "StompB1", "StompB2", "StompB3",
                  "LoopFxA", "LoopFxB", "LoopFxC", "RackA", "RackB", "RackC", "RackDI", "RackMaster")
@@ -246,6 +260,152 @@ def fmt_value(v):
     return f"{float(v):.6g}"
 
 
+# ----------------------------------------------------------------------------- custom IR audio
+
+def juce_encode(data):
+    """Encode bytes with JUCE MemoryBlock::toBase64Encoding ('<size>.' + LSB-first 6-bit stream)."""
+    out, n = [], len(data)
+    for i in range(0, n, 3):
+        chunk = data[i:i + 3]
+        v = int.from_bytes(chunk, "little")
+        for j in range((len(chunk) * 8 + 5) // 6):
+            out.append(_JUCE_B64[(v >> (6 * j)) & 63])
+    return f"{n}." + "".join(out)
+
+
+def juce_decode(blob):
+    """Decode a JUCE MemoryBlock base64 string back into raw bytes."""
+    try:
+        size_s, payload = blob.split(".", 1)
+        size = int(size_s)
+        out = bytearray()
+        for i in range(0, len(payload), 4):
+            v = 0
+            for j, c in enumerate(payload[i:i + 4]):
+                v |= _JUCE_IDX[c] << (6 * j)
+            out.extend(v.to_bytes(3, "little")[:min(3, size - len(out))])
+    except (ValueError, KeyError) as e:
+        raise PresetError(f"invalid Custom IR blob: {e}") from e
+    if len(out) != size:
+        raise PresetError(f"Custom IR blob truncated: got {len(out)} bytes, expected {size}")
+    return bytes(out)
+
+
+def ir_to_blob(samples):
+    """Pack up to 2048 mono float samples at 44.1 kHz into an AmpliTube CustomIRBuffer string."""
+    s = [float(x) for x in samples[:IR_SAMPLES]]
+    if len(s) < IR_SAMPLES:
+        s.extend([0.0] * (IR_SAMPLES - len(s)))
+    return juce_encode(struct.pack(f"<2f{IR_SAMPLES}f", float(IR_SR), float(IR_SAMPLES), *s))
+
+
+def blob_to_ir(blob):
+    """Unpack an AmpliTube CustomIRBuffer string into (sample_rate, [samples])."""
+    raw = juce_decode(blob)
+    if len(raw) < 8:
+        raise PresetError("Custom IR blob has no header")
+    sr, count = struct.unpack_from("<2f", raw, 0)
+    n = min(int(count), (len(raw) - 8) // 4)
+    return int(sr), list(struct.unpack_from(f"<{n}f", raw, 8))
+
+
+def _resample_ir(samples, src_sr, dst_sr=IR_SR, count=IR_SAMPLES):
+    if src_sr == dst_sr:
+        return list(samples[:count])
+    ratio = src_sr / dst_sr
+    cutoff = min(1.0, dst_sr / src_sr)
+    taps = 16
+    out, n_in = [], len(samples)
+    for k in range(count):
+        center = k * ratio
+        base = int(math.floor(center))
+        if base - taps >= n_in:
+            out.append(0.0)
+            continue
+        acc = wsum = 0.0
+        for m in range(base - taps + 1, base + taps + 1):
+            d = center - m
+            u = d / taps
+            if abs(u) >= 1.0:
+                continue
+            win = 0.42 + 0.5 * math.cos(math.pi * u) + 0.08 * math.cos(2.0 * math.pi * u)
+            x = d * cutoff
+            sinc = cutoff if abs(x) < 1e-9 else math.sin(math.pi * x) / (math.pi * d)
+            w = win * sinc
+            wsum += w
+            if 0 <= m < n_in:
+                acc += samples[m] * w
+        out.append(acc / wsum if wsum else 0.0)
+    return out
+
+
+def read_wav_ir(path):
+    """Read a PCM (8/16/24/32-bit) or IEEE-float (32/64-bit) WAV file into (left_2048, right_2048) at 44.1 kHz."""
+    raw = Path(path).read_bytes()
+    if len(raw) < 44 or raw[:4] != b"RIFF" or raw[8:12] != b"WAVE":
+        raise PresetError(f"{Path(path).name} is not a RIFF WAVE file")
+    pos, fmt, data = 12, None, None
+    while pos + 8 <= len(raw):
+        cid, csize = raw[pos:pos + 4], struct.unpack_from("<I", raw, pos + 4)[0]
+        body = raw[pos + 8:pos + 8 + csize]
+        if cid == b"fmt " and len(body) >= 16:
+            tag, ch, sr, _br, align, bits = struct.unpack_from("<HHIIHH", body, 0)
+            if tag == 0xFFFE and len(body) >= 26:
+                tag = struct.unpack_from("<H", body, 24)[0]
+            fmt = (tag, ch, sr, align, bits)
+        elif cid == b"data":
+            data = body
+            if fmt is not None:
+                break
+        pos += 8 + csize + (csize & 1)
+    if fmt is None or data is None:
+        raise PresetError(f"{Path(path).name} is missing WAV fmt or data chunk")
+    tag, ch, sr, align, bits = fmt
+    if ch < 1 or sr <= 0 or align < 1:
+        raise PresetError(f"{Path(path).name} has invalid WAV header")
+    needed = min(len(data) // align, int(math.ceil(IR_SAMPLES * sr / IR_SR)) + 32)
+    bps = bits // 8
+    left, right = [], []
+
+    def sample_at(offset):
+        if tag == 1 and bits == 8:
+            return (data[offset] - 128) / 128.0
+        if tag == 1 and bits == 16:
+            return struct.unpack_from("<h", data, offset)[0] / 32768.0
+        if tag == 1 and bits == 24:
+            return int.from_bytes(data[offset:offset + 3], "little", signed=True) / 8388608.0
+        if tag == 1 and bits == 32:
+            return struct.unpack_from("<i", data, offset)[0] / 2147483648.0
+        if tag == 3 and bits == 32:
+            return struct.unpack_from("<f", data, offset)[0]
+        if tag == 3 and bits == 64:
+            return struct.unpack_from("<d", data, offset)[0]
+        raise PresetError(f"unsupported WAV format (tag={tag}, {bits}-bit)")
+
+    last_off = (ch - 1) * bps
+    for f in range(needed):
+        base = f * align
+        s0 = sample_at(base)
+        left.append(s0)
+        right.append(s0 if ch == 1 else sample_at(base + last_off))
+    if ch == 1:
+        res = _resample_ir(left, sr)
+        return res, list(res)
+    return _resample_ir(left, sr), _resample_ir(right, sr)
+
+
+def write_wav_ir(path, left, right=None):
+    """Write 32-bit IEEE float WAV at 44.1 kHz (mono when left == right, stereo otherwise)."""
+    right = left if right is None else right
+    stereo = list(left) != list(right)
+    ch = 2 if stereo else 1
+    samples = [x for pair in zip(left, right) for x in pair] if stereo else list(left)
+    pcm = struct.pack(f"<{len(samples)}f", *samples)
+    fmt = struct.pack("<HHIIHH", 3, ch, IR_SR, IR_SR * ch * 4, ch * 4, 32)
+    riff = b"WAVEfmt " + struct.pack("<I", len(fmt)) + fmt + b"data" + struct.pack("<I", len(pcm)) + pcm
+    Path(path).write_bytes(b"RIFF" + struct.pack("<I", len(riff)) + riff)
+
+
 class Preset:
     def __init__(self, root, path=None, raw=b""):
         self.root = root
@@ -435,6 +595,61 @@ class Preset:
         amp.attrib.clear()
         for k, v in params.items():
             amp.set(k, fmt_value(v))
+
+    def set_cab(self, section, guid, params):
+        """Put another modeled cab in a cab section, ensuring valid speaker slots."""
+        self._check_editable()
+        sec = self.section(section)
+        sec.set("CabModel", guid)
+        for i in range(4):
+            if not sec.get(f"SpeakerModel{i}"):
+                sec.set(f"SpeakerModel{i}", DEFAULT_SPEAKER)
+        cab = self.target(section)
+        cab.attrib.clear()
+        for k, v in params.items():
+            cab.set(k, fmt_value(v))
+
+    def set_custom_ir(self, section, name, left, right=None):
+        """Load Custom IR audio samples into a cab section, keeping existing IR EQ/level settings if already Custom IR."""
+        self._check_editable()
+        sec = self.section(section)
+        was_ir = norm_guid(sec.get("CabModel")) == norm_guid(CUSTOM_IR)
+        sec.set("CabModel", CUSTOM_IR)
+        for i in range(4):
+            if not sec.get(f"SpeakerModel{i}"):
+                sec.set(f"SpeakerModel{i}", DEFAULT_SPEAKER)
+        if "IRDecimation" not in sec.attrib:
+            sec.set("IRDecimation", "1")
+        cab = self.target(section)
+        if not was_ir:
+            cab.attrib.clear()
+            cab.attrib.update(CUSTOM_IR_DEFAULTS)
+        else:
+            for k, v in CUSTOM_IR_DEFAULTS.items():
+                cab.attrib.setdefault(k, v)
+        blob_l = ir_to_blob(left)
+        blob_r = blob_l if right is None or list(right) == list(left) else ir_to_blob(right)
+        cab.set("CustomIRName", str(name))
+        cab.set("CustomIRBufferL", blob_l)
+        cab.set("CustomIRBufferR", blob_r)
+
+    def load_custom_ir(self, section, wav_path):
+        """Read a .wav impulse response and bake it into a cab section as a Custom IR."""
+        self._check_editable()
+        left, right = read_wav_ir(wav_path)
+        self.set_custom_ir(section, Path(wav_path).name, left, right)
+
+    def export_custom_ir(self, section, wav_path):
+        """Decode a Custom IR cab's embedded buffers into a 44.1 kHz 32-bit float .wav file."""
+        guid, cab = self.cab(section)
+        if norm_guid(guid) != norm_guid(CUSTOM_IR) or cab is None:
+            raise PresetError(f"{section} is not a Custom IR cab")
+        blob_l, blob_r = cab.get("CustomIRBufferL"), cab.get("CustomIRBufferR")
+        if not blob_l or not blob_r:
+            raise PresetError(f"{section} has no Custom IR audio data")
+        _sr, left = blob_to_ir(blob_l)
+        right = list(left) if blob_r == blob_l else blob_to_ir(blob_r)[1]
+        write_wav_ir(wav_path, left, right)
 
     def move_slot(self, section, src, dst):
         """Move the gear in slot src to position dst; the gear in between shift by one."""
@@ -684,6 +899,14 @@ class Schema:
             out[k] = info["mode"] if info["type"] in ("bool01", "enum") else fmt_value(info["median"])
         return out
 
+    def cab_defaults(self, guid):
+        """Factory attribute set for a modeled cab, falling back to a reference cab when unobserved."""
+        out = self.defaults(guid)
+        if out:
+            return out
+        ref = next((g for g, e in sorted(self.data.items()) if e["kind"] == "cab" and e["n"] >= 5), None)
+        return self.defaults(ref) if ref else {}
+
     def channel_filter(self, guid, el):
         """Predicate telling which amp knobs are live for the selected channel.
 
@@ -715,9 +938,10 @@ class Finding:
 
 
 SEVERITY = {"R01": "error", "R02": "error", "R03": "warning", "R04": "warning", "R05": "error",
-            "R06": "error", "R07": "error", "R08": "warning", "R09": "warning", "R10": "info"}
+            "R06": "error", "R07": "error", "R08": "warning", "R09": "warning", "R10": "info", "R11": "warning"}
 SAFE_FIXES = ("rename:", "add_missing", "new_guid", "tonex_cab_off", "cab_unbypass")
 IGNORED_PARAMS = {"FullScreen", "GUILoadComplete"}     # written by AmpliTube 5.10, absent from factory presets
+MIN_MARGIN = {"knob10": 1.0, "db": 3.0, "hz": 100.0, "ms": 20.0}
 IR_BLOB_LEN = 10939                                    # base64 of 2 float32 header values + 2048 float32 samples
 NOISE_GATE = norm_guid("0455f997-43ca-4c9b-9269-286a19d10d48")
 DIME_GATE = norm_guid("5aa37004-52de-4846-bb7b-1816d98562de")
@@ -746,6 +970,7 @@ RULES = {   # rule: (title, what to do when there is no automatic fix)
                                          "the green stretch of its slider."),
     "R09": ("duplicate GUID", ""),
     "R10": ("missing tag", "Pick a Style and a Type in the Meta tab."),
+    "R11": ("broken Program Change", "Reassign or clear this slot in AmpliTube's MIDI Program Change list."),
     "H01": ("house rule", "Advice only: change the chain if you agree."),
     "H02": ("house rule", "Advice only: change the chain if you agree."),
     "H03": ("house rule", "Advice only: change the chain if you agree."),
@@ -839,15 +1064,15 @@ def _schema_findings(kind, guid, sec, idx, el, catalog, schema):
     if live is None:
         return out
     for k, v in el.attrib.items():
-        info = g["params"].get(k)
-        if not info or info["type"] != "num" or info["n"] < 5 or not live(k):
+        info = schema.param(guid, k)
+        if not info or info.get("type") != "num" or info.get("n", 0) < 5 or not live(k):
             continue
         try:
             x = float(v)
         except ValueError:
             continue
-        span = max(info["max"] - info["min"], 1e-9)
-        if x < info["min"] - 0.25 * span or x > info["max"] + 0.25 * span:
+        margin = max(0.25 * (info["max"] - info["min"]), MIN_MARGIN.get(schema.scale(guid, k), 0.0))
+        if x < info["min"] - margin or x > info["max"] + margin:
             out.append(_finding("R08", sec, idx, k,
                                 f"{name} {k}={v} is outside the factory range {info['min']:g}..{info['max']:g}"))
     return out
@@ -903,6 +1128,25 @@ def _identity(preset, dup_guids):
         for k in ("Style", "Type"):
             if meta.get(k, "") in ("", "None"):
                 yield _finding("R10", "MetaInfo", None, k, f"MetaInfo {k} is empty")
+
+
+def lint_pc_map(presets_dir, ik_path=None):
+    """R11: ProgramChangePresetList.ik slots pointing to preset files that do not exist."""
+    presets_dir = Path(presets_dir)
+    ik_path = Path(ik_path) if ik_path else presets_dir.parent / "ProgramChangePresetList.ik"
+    if not ik_path.is_file():
+        return []
+    try:
+        root = ET.fromstring(ik_path.read_bytes().decode("utf-8", errors="replace").lstrip("\ufeff"))
+    except (ET.ParseError, OSError) as e:
+        return [_finding("R01", "ProgramChangeMap", None, "", str(e))]
+    slots = []
+    for k, v in root.attrib.items():
+        m = re.fullmatch(r"PC(\d+)", k)
+        if m and v:
+            slots.append((int(m.group(1)), k, v))
+    return [_finding("R11", "ProgramChangeMap", num, key, f"{key} points to missing preset '{rel}'")
+            for num, key, rel in sorted(slots) if not (presets_dir / rel).is_file()]
 
 
 def _house_rules(preset, active):
@@ -1178,6 +1422,8 @@ class Index:
             if not on:
                 continue
             words.append(name)
+            if el.get("ToneModelName"):
+                words.append(el.get("ToneModelName"))
             for k, v in el.attrib.items():
                 try:
                     x = float(v)
@@ -1254,9 +1500,11 @@ class Index:
             return "p.id in (select preset_id from meta where key != 'ir' and value like ?)", [like]
         if fld == "is":
             v = value.lower()
-            if v in ("customir", "tonex"):
-                guid = norm_guid(CUSTOM_IR if v == "customir" else TONEX)
-                return "p.id in (select preset_id from gear where active = 1 and guid = ?)", [guid]
+            if v == "customir":
+                return "p.id in (select preset_id from gear where active = 1 and guid = ?)", [norm_guid(CUSTOM_IR)]
+            if v == "tonex":
+                return ("p.id in (select preset_id from gear where active = 1 and guid in (?, ?))",
+                        [norm_guid(TONEX), norm_guid(TONEX_STOMP)])
             if v == "multiamp":
                 return "p.chain in ('Chain12', 'Chain13', 'Chain22')", []
             if v == "lint":
@@ -1294,10 +1542,10 @@ def amplitube_running():
         return False
     try:
         out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq AmpliTube 5.exe", "/NH"], capture_output=True,
-                             text=True, timeout=10, creationflags=subprocess.CREATE_NO_WINDOW).stdout
+                             timeout=10, creationflags=subprocess.CREATE_NO_WINDOW).stdout
     except (OSError, subprocess.SubprocessError):
         return False
-    return "AmpliTube 5.exe" in out
+    return b"AmpliTube 5.exe" in out
 
 
 class Store:
@@ -1466,6 +1714,9 @@ class App:
     def lint(self, preset):
         return lint(preset, self.catalog, self.schema, self.index.duplicate_guids(), self.cfg.house_rules)
 
+    def lint_pc(self):
+        return lint_pc_map(self.cfg.presets_dir)
+
     def refresh(self, rebuild=False):
         return self.index.refresh(lambda p: lint(p, self.catalog, self.schema, (), self.cfg.house_rules), rebuild)
 
@@ -1536,6 +1787,14 @@ def _apply_fixes(preset, findings, rules, destructive, schema):
 
 def _cmd_lint(app, args):
     target = Path(args.target)
+    if args.target.lower() == "pc" or target.suffix.lower() == ".ik":
+        ik = target if target.suffix.lower() == ".ik" else app.cfg.presets_dir.parent / "ProgramChangePresetList.ik"
+        findings = lint_pc_map(app.cfg.presets_dir, ik)
+        report = [{"path": str(ik), "findings": [asdict(f) for f in findings]}]
+        lines = [f"{ik.name}: {len(findings)} finding(s)"] + [
+            f"  {f.severity:<7} {f.rule} {f.section}.{f.index} {f.param}: {f.message}" for f in findings]
+        _emit(report, args.json, "\n".join(lines))
+        return 1 if any(f.severity == "error" for f in findings) else 0
     paths = sorted(target.rglob("*.at5p")) if target.is_dir() else [app.resolve(args.target)]
     wanted = {r.strip().upper() for r in args.fix.split(",") if r.strip()} if args.fix else set()
     report, text, has_error = [], [], False
@@ -1562,6 +1821,14 @@ def _cmd_lint(app, args):
                 findings = lint(preset, app.catalog, app.schema, app.index.duplicate_guids(), app.cfg.house_rules)
         has_error = has_error or any(f.severity == "error" for f in findings)
         report.append(entry)
+    if target.is_dir() and target.resolve() == app.cfg.presets_dir.resolve():
+        pc_findings = app.lint_pc()
+        if pc_findings:
+            ik = app.cfg.presets_dir.parent / "ProgramChangePresetList.ik"
+            report.append({"path": str(ik), "findings": [asdict(f) for f in pc_findings]})
+            text.append(f"{ik.name}: {len(pc_findings)} finding(s)")
+            text += [f"  {f.severity:<7} {f.rule} {f.section}.{f.index} {f.param}: {f.message}" for f in pc_findings]
+            has_error = has_error or any(f.severity == "error" for f in pc_findings)
     _emit(report, args.json, "\n".join(text))
     return 1 if has_error else 0
 
