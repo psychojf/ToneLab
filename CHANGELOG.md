@@ -1,5 +1,15 @@
 # Changelog
 
+## V1.1 - 2026-12-08
+
+- Cabs: right-click to replace a cab, load a `.wav` impulse response as a Custom IR (mono or stereo, any sample rate, resampled to 44.1 kHz), or export a Custom IR to a `.wav`. Standard library only
+- Mixer tab: the preset's Input and Output levels in dB
+- History: Ctrl+click two versions to compare them with each other
+- Lint R08 is quieter: a minimum margin per kind of value (knob, dB, Hz, ms), so a factory range that is a single value no longer flags every change; real ranges for 6 Band EQ, 7 Band Graphic, Parametric EQ 3, Pre EQ 3 and White 2A
+- Lint R11: slots of AmpliTube's MIDI Program Change list that point to a missing preset, counted in the status bar and in `python at5core.py lint pc`
+- Search: TONEX capture names are found by plain words; `is:tonex` includes the TONEX Stomp
+- Fix: AmpliTube detection failed when Python ran in UTF-8 mode on a non-English Windows
+
 ## V1.0 - 2026-12-03
 
 First public release.

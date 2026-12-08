@@ -104,8 +104,12 @@ name and the content of the presets. Then:
   tag:metal          any tag of the Meta tab
   is:lint            presets with lint findings
   is:customir  is:tonex  is:multiamp  is:broken
+                     (is:tonex: the TONEX amp or the
+                     TONEX Stomp)
   p:Drive>7          a parameter against a number
                      (also >=  <  <=  =)
+
+Plain words also find a TONEX capture by its name.
 
 A - in front excludes:  amp:mesa -fx:gate
 Terms combine:  tag:metal is:multiamp -fx:gate
@@ -135,6 +139,22 @@ Input, Path A, Path B, Path C, Master.
   Alt+Left/Right  move the selected block in its section
   Ctrl+B          bypass or enable the selected block
 
+CABS AND CUSTOM IRS
+
+Right-click a cab:
+
+  Replace cab...       put another cab in its place
+  Load Custom IR...    pick a .wav impulse response: the cab
+                       becomes a Custom IR that holds it.
+                       Mono or stereo, any sample rate: it is
+                       resampled to 44.1 kHz and cut to the
+                       2048 samples AmpliTube stores
+  Export IR...         on a Custom IR cab: save its impulse
+                       response as a .wav (32-bit float,
+                       44.1 kHz)
+
+Like every other edit, nothing is written until you save.
+
 -----------------------------------------------------------
 PARAMETERS
 -----------------------------------------------------------
@@ -154,8 +174,10 @@ preset still stores AmpliTube's GUID, exactly as AmpliTube
 writes it. Hover the box to see it.
 
 The other tabs:
-  Mixer   the studio mixer: level, pan and width of the DI
-          and of each cab's two mics, room and bus
+  Mixer   on top, the preset's Input and Output levels in
+          dB (0 dB is unity gain). Under them, the studio
+          mixer: level, pan and width of the DI and of each
+          cab's two mics, room and bus
   Meta    the tags AmpliTube's browser filters on: Style,
           Type, Sound character, Artist, keywords...
   XML     the raw file, read-only
@@ -190,6 +212,12 @@ The Fix column:
   R08  a value far outside the factory range       by hand
   R09  the same GUID as another preset file        auto
   R10  the Style or the Type tag is empty          by hand
+  R11  a slot of AmpliTube's MIDI Program Change   by hand
+       list points to a missing preset
+
+R11 is about ProgramChangePresetList.ik, not one preset: the
+status bar counts the broken slots ("1 broken PC"), and its
+tooltip lists them. Reassign or clear them in AmpliTube.
 
 Nothing is written by a fix until you save.
 
@@ -226,7 +254,9 @@ the open preset, newest first.
             replaces is kept too, so a restore can be undone
             the same way
   Diff      compare the selected version with the preset as
-            it is now (double-click does the same)
+            it is now (double-click does the same). Ctrl+click
+            a second version to compare the two with each
+            other
   Fork      make a new preset out of the selected version
   Keep      protect the selected version from any future
             clean-up
@@ -293,4 +323,6 @@ Deleting tonelab_journal.sqlite and versions\ deletes your
 history. The presets themselves stay in AmpliTube's folder.
 
 Tone Lab never goes online, and never touches AmpliTube
-itself: it only reads and writes preset files.
+itself: it reads and writes preset files, reads AmpliTube's
+Program Change list, and reads or writes a .wav only when you
+pick one for a Custom IR.

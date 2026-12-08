@@ -13,7 +13,7 @@ AmpliTube presets are plain XML, and AmpliTube's own browser shows you one prese
 ### The library
 
 - **Every preset in one list.** Your own presets and the factory ones, with their chain layout and a lint badge on each row
-- **Search that knows what a preset contains.** `amp:mesa`, `cab:"brit 8000"`, `fx:`, `mic:`, `ir:` (a custom IR file name), `chain:Chain12`, `tag:metal`, `p:Drive>7`, `is:lint`, `is:multiamp`, `is:tonex`, and `-` in front of any of them to exclude
+- **Search that knows what a preset contains.** `amp:mesa`, `cab:"brit 8000"`, `fx:`, `mic:`, `ir:` (a custom IR file name), `chain:Chain12`, `tag:metal`, `p:Drive>7`, `is:lint`, `is:multiamp`, `is:tonex` (the TONEX amp or the TONEX Stomp), and `-` in front of any of them to exclude. Plain words also find a TONEX capture by its name
 - **Source filter.** *mine* (your editable presets), *factory* (read-only, as AmpliTube installed them) or *workspace* (extra folders you add)
 
 ### The preset
@@ -23,7 +23,8 @@ AmpliTube presets are plain XML, and AmpliTube's own browser shows you one prese
 - **Every knob against the factory presets.** A green stretch under each slider shows where the factory presets keep that knob (5th to 95th percentile), with a tick and a button for their median
 - **Gains in dB.** Linear gains are shown and typed in dB, not as AmpliTube's raw 0..1 values
 - **Mics and speakers by name.** A cab's mics and speakers are picked by name (Dynamic 57, Brit V1...), and the preset still stores the GUID exactly as AmpliTube writes it
-- **Mixer, Meta and XML tabs.** The studio mixer, the browser tags (Style, Type, Artist, keywords...) and the raw XML
+- **Cabs and Custom IRs.** Right-click a cab to replace it with another one, to load a `.wav` impulse response into it as a Custom IR (mono or stereo, any sample rate, resampled to 44.1 kHz and cut to the 2048 samples AmpliTube stores), or to export a Custom IR back to a `.wav`
+- **Mixer, Meta and XML tabs.** The preset's Input and Output levels in dB and the studio mixer, the browser tags (Style, Type, Artist, keywords...) and the raw XML
 
 ### Lint: what looks wrong, and whether it can be fixed
 
@@ -49,11 +50,14 @@ Each finding says how it gets fixed:
 | R08 | A value far outside the factory range | by hand |
 | R09 | The same GUID as another preset file | auto |
 | R10 | An empty Style or Type tag | by hand |
+| R11 | A slot of AmpliTube's MIDI Program Change list (`ProgramChangePresetList.ik`) that points to a missing preset | by hand |
+
+R11 is about the Program Change list, not about one preset: the status bar counts the broken slots, and its tooltip lists them.
 
 ### Saving, history, comparing
 
 - **Nothing is written before Save, and every save shows what it writes.** Each change with its before and after, and a note you can attach
-- **Every version is kept.** The History pane lists every saved version of the open preset. Diff, restore or fork any of them. A restore is itself undoable
+- **Every version is kept.** The History pane lists every saved version of the open preset. Diff one against the preset as it is now, or two against each other (Ctrl+click the second); restore or fork any of them. A restore is itself undoable
 - **A baseline on first sight.** The first time Tone Lab sees one of your presets it records it as is, so even your first save can be undone
 - **Factory presets are read-only.** Fork one (Ctrl+D) to work on a copy with its own GUID
 - **Compare any two presets.** Both chains side by side, the blocks that differ outlined in red, and every parameter that differs in a table
@@ -130,6 +134,7 @@ The `.exe` lands in the project folder, next to `tonelab_config.json` and `data\
 python at5core.py search "amp:mesa is:lint"
 python at5core.py show "Modern Rhythm"
 python at5core.py lint "Modern Rhythm" --fix R04
+python at5core.py lint pc
 python at5core.py diff "High Gain" "Boosted Gain"
 python at5core.py set "Modern Rhythm" AmpA.Ch3Gain_MesaDualRectifier=7
 python at5core.py history "Modern Rhythm"
@@ -159,7 +164,7 @@ Written at run time, beside the program: `tonelab_index.sqlite` (the library ind
 - `data/catalog.json`: gear names and GUIDs, read from the gear manifests that AmpliTube 5 installs
 - `data/param_schema.json`: statistics computed from AmpliTube 5's factory presets
 
-Neither holds any audio, impulse response or amp model data. Tone Lab only reads and writes preset files; it never touches AmpliTube itself, and it never goes online.
+Neither holds any audio, impulse response or amp model data. Tone Lab reads and writes preset files, reads AmpliTube's Program Change list, and reads or writes a `.wav` only when you pick one for a Custom IR. It never touches AmpliTube itself, and it never goes online.
 
 ## Usage
 
